@@ -30,6 +30,9 @@ static void sub_80730C0(u16);
 static void sub_80730E8(u16);
 static void sub_807361C(u16);
 
+static void gTilsetAnimRoutine_Slateport(u16);
+static void gTilesetAnimRoutine_SlateportLighthouse(u16);
+
 static void sub_8073424(u16);
 static void sub_80734A0(u16);
 static void sub_8073514(u16);
@@ -281,6 +284,34 @@ static const u8 *const gTilesetAnims_Mauville3[] =
     gTilesetAnims_Mauville1_Frame0,
     gTilesetAnims_Mauville1_Frame4,
     gTilesetAnims_Mauville1_Frame4,
+};
+
+static const u8 gTilesetAnims_Slateport0_Frame0[] = INCBIN_U8("data/tilesets/secondary/slateport/anim/0/0.4bpp");
+static const u8 gTilesetAnims_Slateport0_Frame1[] = INCBIN_U8("data/tilesets/secondary/slateport/anim/0/1.4bpp");
+static const u8 gTilesetAnims_Slateport0_Frame2[] = INCBIN_U8("data/tilesets/secondary/slateport/anim/0/2.4bpp");
+static const u8 gTilesetAnims_Slateport0_Frame3[] = INCBIN_U8("data/tilesets/secondary/slateport/anim/0/3.4bpp");
+static const u8 gTilesetAnims_Slateport0_Frame4[] = INCBIN_U8("data/tilesets/secondary/slateport/anim/0/4.4bpp");
+static const u8 gTilesetAnims_Slateport0_Frame5[] = INCBIN_U8("data/tilesets/secondary/slateport/anim/0/5.4bpp");
+static const u8 gTilesetAnims_Slateport0_Frame6[] = INCBIN_U8("data/tilesets/secondary/slateport/anim/0/6.4bpp");
+
+static const u8 *const gTilesetAnims_Slateport0[] =
+{
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame0,
+    gTilesetAnims_Slateport0_Frame1,
+    gTilesetAnims_Slateport0_Frame2,
+    gTilesetAnims_Slateport0_Frame3,
+    gTilesetAnims_Slateport0_Frame4,
+    gTilesetAnims_Slateport0_Frame5,
+    gTilesetAnims_Slateport0_Frame6,
 };
 
 static const u8 gTilesetAnims_Rustboro0_Frame0[] = INCBIN_U8("data/tilesets/secondary/rustboro/anim/0/0.4bpp");
@@ -625,9 +656,9 @@ void TilesetCB_Dewford(void)
 
 void TilesetCB_Slateport(void)
 {
-    gTileset2AnimFrame = 0;
+    gTileset2AnimFrame = gTileset1AnimFrame;
     gTileset2AnimLength = gTileset1AnimLength;
-    gTileset2AnimCallback = 0;
+    gTileset2AnimCallback = gTilsetAnimRoutine_Slateport;
 }
 
 void TilesetCB_Mauville(void)
@@ -735,6 +766,25 @@ void TilesetCB_BikeShop(void)
     gTileset2AnimCallback = sub_80738EC;
 }
 
+static void gTilsetAnimRoutine_Slateport(u16 a1)
+{
+    int v1;
+    v1 = a1 % 8;
+    if (v1 == 0)
+    {
+        gTilesetAnimRoutine_SlateportLighthouse(a1 / 8);
+    }
+}
+
+static void gTilesetAnimRoutine_SlateportLighthouse(u16 a1)
+{
+    int v1, v2;
+    v1 = a1 % 16;
+    v2 = (31 - v1) % 16;
+    QueueTilesetAnimDma(gTilesetAnims_Slateport0[v1], (void *)(VRAM + 0x5E00), 0x100);
+    QueueTilesetAnimDma(gTilesetAnims_Slateport0[v2], (void *)(VRAM + 0x5F00), 0x100);
+}
+
 static void sub_8073424(u16 a1)
 {
     int v1;
@@ -767,12 +817,12 @@ static void sub_80734A0(u16 a1)
     if (v1 == 7) sub_8073704(a1 / 8, 7);
 }
 
-static void sub_8073514(u16 a1)
+static void sub_8073514(u16 a1) // Lavaridge
 {
     int v1;
     v1 = a1 % 0x10;
-    if (v1 == 0) sub_8073644(a1 / 0x10);
-    if (v1 == 1) sub_8073808(a1 / 0x10);
+    if (v1 == 0) sub_8073644(a1 / 0x10); // Steam puffs
+    if (v1 == 1) sub_8073808(a1 / 0x10); // Lava-y somthing??
 }
 
 static void sub_8073540(u16 a1)
@@ -831,7 +881,7 @@ static void sub_807368C(u8 a1)
 {
     int v1;
     v1 = a1 % 4;
-    QueueTilesetAnimDma(gTilesetAnims_Pacifidlog0[v1], BG_TILE_ADDR(244), 0x3c0);
+    QueueTilesetAnimDma(gTilesetAnims_Pacifidlog0[v1], BG_TILE_ADDR(244), 0x400);
 }
 
 static void sub_80736B4(u8 a1)
@@ -887,9 +937,10 @@ static void sub_80737E0(u16 a1)
 
 static void sub_8073808(u16 a1)
 {
-    int v1;
-    v1 = a1 % 4;
-    QueueTilesetAnimDma(gTilesetAnims_Lavaridge1_Cave0[v1], BG_TILE_ADDR(168), 0x80);
+    // DUMMIED OUT
+    //int v1;
+    //v1 = a1 % 4;
+    //QueueTilesetAnimDma(gTilesetAnims_Lavaridge1_Cave0[v1], BG_TILE_ADDR(168), 0x80);
 }
 
 static void sub_8073830(u16 a1, u8 a2)

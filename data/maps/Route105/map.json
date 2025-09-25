@@ -11,14 +11,14 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "direction": "up",
+      "map": "MAP_ROUTE104",
       "offset": 0,
-      "map": "MAP_ROUTE104"
+      "direction": "up"
     },
     {
-      "direction": "down",
+      "map": "MAP_ROUTE106",
       "offset": 0,
-      "map": "MAP_ROUTE106"
+      "direction": "down"
     }
   ],
   "object_events": [
@@ -37,8 +37,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M",
-      "x": 10,
-      "y": 44,
+      "x": 14,
+      "y": 39,
       "elevation": 1,
       "movement_type": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
       "movement_range_x": 7,
@@ -76,8 +76,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 8,
-      "y": 73,
+      "x": -6,
+      "y": 65,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -89,8 +89,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 12,
-      "y": 51,
+      "x": -5,
+      "y": 49,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN_AND_UP",
       "movement_range_x": 0,
@@ -103,8 +103,8 @@
   ],
   "warp_events": [
     {
-      "x": 9,
-      "y": 20,
+      "x": -15,
+      "y": 33,
       "elevation": 0,
       "dest_map": "MAP_ISLAND_CAVE",
       "dest_warp_id": "0"
@@ -114,8 +114,8 @@
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 15,
-      "y": 68,
+      "x": -6,
+      "y": 60,
       "elevation": 3,
       "item": "ITEM_HEART_SCALE",
       "flag": "FLAG_HIDDEN_ITEM_59"

@@ -11,14 +11,14 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "direction": "left",
+      "map": "MAP_PACIFIDLOG_TOWN",
       "offset": 0,
-      "map": "MAP_PACIFIDLOG_TOWN"
+      "direction": "left"
     },
     {
-      "direction": "right",
+      "map": "MAP_ROUTE130",
       "offset": 0,
-      "map": "MAP_ROUTE130"
+      "direction": "right"
     }
   ],
   "object_events": [
@@ -103,8 +103,8 @@
   ],
   "warp_events": [
     {
-      "x": 36,
-      "y": 6,
+      "x": 35,
+      "y": -4,
       "elevation": 3,
       "dest_map": "MAP_SKY_PILLAR_ENTRANCE",
       "dest_warp_id": "0"

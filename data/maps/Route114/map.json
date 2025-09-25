@@ -11,14 +11,14 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "direction": "left",
+      "map": "MAP_ROUTE115",
       "offset": 40,
-      "map": "MAP_ROUTE115"
+      "direction": "left"
     },
     {
-      "direction": "right",
+      "map": "MAP_FALLARBOR_TOWN",
       "offset": 0,
-      "map": "MAP_FALLARBOR_TOWN"
+      "direction": "right"
     }
   ],
   "object_events": [
@@ -50,7 +50,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 15,
+      "x": 14,
       "y": 65,
       "elevation": 7,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
@@ -76,8 +76,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_CAMPER",
-      "x": 22,
-      "y": 50,
+      "x": 13,
+      "y": 48,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -89,8 +89,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_PICNICKER",
-      "x": 19,
-      "y": 35,
+      "x": 20,
+      "y": 37,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -102,8 +102,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MANIAC",
-      "x": 20,
-      "y": 56,
+      "x": 22,
+      "y": 49,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
@@ -154,7 +154,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 12,
+      "x": 1,
       "y": 43,
       "elevation": 4,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -193,7 +193,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAN_5",
-      "x": 27,
+      "x": 43,
       "y": 42,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
@@ -207,7 +207,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN",
       "x": 23,
-      "y": 20,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -219,7 +219,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN",
-      "x": 19,
+      "x": 20,
       "y": 26,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
@@ -232,8 +232,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAN_6",
-      "x": 30,
-      "y": 58,
+      "x": 25,
+      "y": 43,
       "elevation": 5,
       "movement_type": "MOVEMENT_TYPE_ROTATE_COUNTERCLOCKWISE",
       "movement_range_x": 0,
@@ -297,8 +297,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LASS",
-      "x": 24,
-      "y": 44,
+      "x": 27,
+      "y": 36,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -310,8 +310,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LASS",
-      "x": 23,
-      "y": 44,
+      "x": 26,
+      "y": 36,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -338,7 +338,7 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 27,
+      "x": 35,
       "y": 36,
       "elevation": 0,
       "dest_map": "MAP_ROUTE114_LANETTES_HOUSE",
@@ -393,22 +393,22 @@
     },
     {
       "type": "secret_base",
-      "x": 11,
-      "y": 27,
+      "x": 12,
+      "y": 28,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_TREE3_2"
     },
     {
       "type": "secret_base",
-      "x": 12,
-      "y": 27,
+      "x": 13,
+      "y": 28,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_TREE4_2"
     },
     {
       "type": "sign",
-      "x": 25,
-      "y": 38,
+      "x": 35,
+      "y": 37,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route114_EventScript_1507E8"
@@ -423,15 +423,15 @@
     },
     {
       "type": "secret_base",
-      "x": 32,
-      "y": 57,
+      "x": 43,
+      "y": 44,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_BROWN_CAVE4_3"
     },
     {
       "type": "hidden_item",
       "x": 7,
-      "y": 30,
+      "y": 33,
       "elevation": 3,
       "item": "ITEM_REVIVE",
       "flag": "FLAG_HIDDEN_ITEM_2A"

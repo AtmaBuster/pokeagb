@@ -21,7 +21,7 @@
     {
       "id": "HEAL_LOCATION_SLATEPORT_CITY",
       "map": "MAP_SLATEPORT_CITY",
-      "x": 19,
+      "x": 13,
       "y": 20
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": "HEAL_LOCATION_LILYCOVE_CITY",
       "map": "MAP_LILYCOVE_CITY",
-      "x": 24,
+      "x": 17,
       "y": 15
     },
     {
@@ -93,7 +93,7 @@
     {
       "id": "HEAL_LOCATION_LAVARIDGE_TOWN",
       "map": "MAP_LAVARIDGE_TOWN",
-      "x": 9,
+      "x": 12,
       "y": 7
     },
     {
@@ -111,7 +111,7 @@
     {
       "id": "HEAL_LOCATION_PACIFIDLOG_TOWN",
       "map": "MAP_PACIFIDLOG_TOWN",
-      "x": 8,
+      "x": 9,
       "y": 16
     },
     {
