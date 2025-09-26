@@ -937,10 +937,9 @@ static void sub_80737E0(u16 a1)
 
 static void sub_8073808(u16 a1)
 {
-    // DUMMIED OUT
-    //int v1;
-    //v1 = a1 % 4;
-    //QueueTilesetAnimDma(gTilesetAnims_Lavaridge1_Cave0[v1], BG_TILE_ADDR(168), 0x80);
+    int v1;
+    v1 = a1 % 4;
+    QueueTilesetAnimDma(gTilesetAnims_Lavaridge1_Cave0[v1], BG_TILE_ADDR(202), 0x80);
 }
 
 static void sub_8073830(u16 a1, u8 a2)

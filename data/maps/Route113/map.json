@@ -349,13 +349,6 @@
       "script": "Route113_EventScript_150629"
     },
     {
-      "type": "secret_base",
-      "x": 49,
-      "y": 7,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_RED_CAVE1_3"
-    },
-    {
       "type": "hidden_item",
       "x": 72,
       "y": 4,

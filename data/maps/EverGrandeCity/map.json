@@ -40,7 +40,7 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 18,
+      "x": 19,
       "y": 27,
       "elevation": 0,
       "dest_map": "MAP_VICTORY_ROAD_1F",
@@ -153,7 +153,7 @@
       "type": "sign",
       "x": 19,
       "y": 43,
-      "elevation": 5,
+      "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EverGrandeCity_EventScript_VictoryRoadSign"
     },
@@ -169,7 +169,7 @@
       "type": "sign",
       "x": 22,
       "y": 51,
-      "elevation": 5,
+      "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EverGrandeCity_EventScript_CitySign"
     },

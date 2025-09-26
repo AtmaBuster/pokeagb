@@ -244,13 +244,6 @@
   "bg_events": [
     {
       "type": "secret_base",
-      "x": 33,
-      "y": 28,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_BROWN_CAVE4_2"
-    },
-    {
-      "type": "secret_base",
       "x": 21,
       "y": 18,
       "elevation": 0,
@@ -299,41 +292,6 @@
       "y": 8,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_BROWN_CAVE1_3"
-    },
-    {
-      "type": "secret_base",
-      "x": 39,
-      "y": 51,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_BROWN_CAVE2_3"
-    },
-    {
-      "type": "secret_base",
-      "x": 9,
-      "y": 17,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_TREE2_4"
-    },
-    {
-      "type": "secret_base",
-      "x": 10,
-      "y": 17,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_TREE3_3"
-    },
-    {
-      "type": "secret_base",
-      "x": 34,
-      "y": 28,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_BROWN_CAVE3_3"
-    },
-    {
-      "type": "secret_base",
-      "x": 39,
-      "y": 54,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_RED_CAVE3_1"
     },
     {
       "type": "hidden_item",

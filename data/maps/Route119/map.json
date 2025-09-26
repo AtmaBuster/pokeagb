@@ -720,13 +720,6 @@
     },
     {
       "type": "secret_base",
-      "x": -5,
-      "y": 5,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_SHRUB1_1"
-    },
-    {
-      "type": "secret_base",
       "x": 1,
       "y": 90,
       "elevation": 0,
@@ -761,20 +754,6 @@
       "secret_base_id": "SECRET_BASE_SHRUB4_1"
     },
     {
-      "type": "secret_base",
-      "x": -5,
-      "y": 10,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_BLUE_CAVE3_3"
-    },
-    {
-      "type": "secret_base",
-      "x": -5,
-      "y": 7,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_BLUE_CAVE4_3"
-    },
-    {
       "type": "hidden_item",
       "x": 4,
       "y": 80,
@@ -799,31 +778,10 @@
     },
     {
       "type": "secret_base",
-      "x": -5,
-      "y": 9,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_TREE2_3"
-    },
-    {
-      "type": "secret_base",
-      "x": -5,
-      "y": 8,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_TREE4_3"
-    },
-    {
-      "type": "secret_base",
       "x": 37,
       "y": 73,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_SHRUB3_3"
-    },
-    {
-      "type": "secret_base",
-      "x": -5,
-      "y": 6,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_SHRUB4_3"
     },
     {
       "type": "hidden_item",

@@ -757,27 +757,6 @@
       "secret_base_id": "SECRET_BASE_SHRUB4_2"
     },
     {
-      "type": "secret_base",
-      "x": 44,
-      "y": 62,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_BLUE_CAVE2_3"
-    },
-    {
-      "type": "secret_base",
-      "x": 46,
-      "y": 62,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_SHRUB1_3"
-    },
-    {
-      "type": "secret_base",
-      "x": 46,
-      "y": 63,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_SHRUB2_3"
-    },
-    {
       "type": "hidden_item",
       "x": 4,
       "y": 11,
@@ -808,13 +787,6 @@
       "elevation": 3,
       "item": "ITEM_ZINC",
       "flag": "FLAG_HIDDEN_ITEM_46"
-    },
-    {
-      "type": "secret_base",
-      "x": 46,
-      "y": 64,
-      "elevation": 0,
-      "secret_base_id": "SECRET_BASE_SHRUB1_4"
     }
   ]
 }
