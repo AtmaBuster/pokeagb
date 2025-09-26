@@ -47,8 +47,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F",
-      "x": 45,
-      "y": 44,
+      "x": 54,
+      "y": 45,
       "elevation": 1,
       "movement_type": "MOVEMENT_TYPE_FACE_UP_LEFT_AND_RIGHT",
       "movement_range_x": 0,

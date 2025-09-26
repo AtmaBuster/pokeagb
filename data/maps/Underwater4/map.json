@@ -11,21 +11,21 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "direction": "up",
+      "map": "MAP_UNDERWATER3",
       "offset": 0,
-      "map": "MAP_UNDERWATER3"
+      "direction": "up"
     },
     {
-      "direction": "emerge",
+      "map": "MAP_ROUTE128",
       "offset": 0,
-      "map": "MAP_ROUTE128"
+      "direction": "emerge"
     }
   ],
   "object_events": [],
   "warp_events": [
     {
       "x": 38,
-      "y": 26,
+      "y": 27,
       "elevation": 3,
       "dest_map": "MAP_UNDERWATER_SEAFLOOR_CAVERN",
       "dest_warp_id": "0"
@@ -35,8 +35,8 @@
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 38,
-      "y": 19,
+      "x": 80,
+      "y": 22,
       "elevation": 3,
       "item": "ITEM_PROTEIN",
       "flag": "FLAG_HIDDEN_ITEM_19"
