@@ -422,3 +422,51 @@ gMetatiles_BattleTower:: @ 82863BE
 gMetatileAttributes_BattleTower:: @ 8286BEE
 	.incbin "data/tilesets/secondary/battle_tower/metatile_attributes.bin"
 
+
+	.align 1
+gMetatiles_GeneralXLS::
+	.incbin "data/tilesets/primary/general_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_GeneralXLS::
+	.incbin "data/tilesets/primary/general_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_RustboroXLS::
+	.incbin "data/tilesets/secondary/rustboro_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_RustboroXLS::
+	.incbin "data/tilesets/secondary/rustboro_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_MauvilleXLS::
+	.incbin "data/tilesets/secondary/mauville_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_MauvilleXLS::
+	.incbin "data/tilesets/secondary/mauville_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_FallarborXLS::
+	.incbin "data/tilesets/secondary/fallarbor_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_FallarborXLS::
+	.incbin "data/tilesets/secondary/fallarbor_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_LavaridgeXLS::
+	.incbin "data/tilesets/secondary/lavaridge_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_LavaridgeXLS::
+	.incbin "data/tilesets/secondary/lavaridge_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_LilycoveXLS::
+	.incbin "data/tilesets/secondary/lilycove_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_LilycoveXLS::
+	.incbin "data/tilesets/secondary/lilycove_xls/metatile_attributes.bin"

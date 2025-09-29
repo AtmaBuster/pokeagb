@@ -693,3 +693,69 @@ gTileset_BattleTower:: @ 828724C
 	.4byte gMetatiles_BattleTower
 	.4byte gMetatileAttributes_BattleTower
 	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_GeneralXLS::
+	.byte TRUE @ is compressed
+	.byte FALSE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_GeneralXLS
+	.4byte gTilesetPalettes_GeneralXLS
+	.4byte gMetatiles_GeneralXLS
+	.4byte gMetatileAttributes_GeneralXLS
+	.4byte TilesetCB_General @ animation callback
+
+	.align 2
+gTileset_RustboroXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_RustboroXLS
+	.4byte gTilesetPalettes_RustboroXLS
+	.4byte gMetatiles_RustboroXLS
+	.4byte gMetatileAttributes_RustboroXLS
+	.4byte TilesetCB_Rustboro @ animation callback
+
+	.align 2
+gTileset_MauvilleXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_MauvilleXLS
+	.4byte gTilesetPalettes_MauvilleXLS
+	.4byte gMetatiles_MauvilleXLS
+	.4byte gMetatileAttributes_MauvilleXLS
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_FallarborXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_FallarborXLS
+	.4byte gTilesetPalettes_FallarborXLS
+	.4byte gMetatiles_FallarborXLS
+	.4byte gMetatileAttributes_FallarborXLS
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_LavaridgeXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_LavaridgeXLS
+	.4byte gTilesetPalettes_LavaridgeXLS
+	.4byte gMetatiles_LavaridgeXLS
+	.4byte gMetatileAttributes_LavaridgeXLS
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_LilycoveXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_LilycoveXLS
+	.4byte gTilesetPalettes_LilycoveXLS
+	.4byte gMetatiles_LilycoveXLS
+	.4byte gMetatileAttributes_LilycoveXLS
+	.4byte NULL @ animation callback

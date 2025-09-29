@@ -103,8 +103,8 @@
   ],
   "warp_events": [
     {
-      "x": 35,
-      "y": -4,
+      "x": 37,
+      "y": 5,
       "elevation": 3,
       "dest_map": "MAP_SKY_PILLAR_ENTRANCE",
       "dest_warp_id": "0"

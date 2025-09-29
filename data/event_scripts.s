@@ -1687,3 +1687,126 @@ Text_1C6C62: @ 81C6C62
 
 	.include "data/text/save.inc"
 	.include "data/text/birch_speech.inc"
+
+	.include "data/maps/Route103_XLS/scripts.inc"
+	.include "data/maps/Route103_XLS/text.inc"
+
+	.include "data/maps/Route105_XLS/scripts.inc"
+	.include "data/maps/Route105_XLS/text.inc"
+
+	.include "data/maps/Route104_XLS/scripts.inc"
+	.include "data/maps/Route104_XLS/text.inc"
+
+	.include "data/maps/Route116_XLS/scripts.inc"
+	.include "data/maps/Route116_XLS/text.inc"
+
+	.include "data/maps/Route102_XLS/scripts.inc"
+	.include "data/maps/Route102_XLS/text.inc"
+
+	.include "data/maps/Route101_XLS/scripts.inc"
+	.include "data/maps/Route101_XLS/text.inc"
+
+	.include "data/maps/PacifidlogTown_XLS/scripts.inc"
+	.include "data/maps/PacifidlogTown_XLS/text.inc"
+
+	.include "data/maps/VerdanturfTown_XLS/scripts.inc"
+	.include "data/maps/VerdanturfTown_XLS/text.inc"
+
+	.include "data/maps/FallarborTown_XLS/scripts.inc"
+	.include "data/maps/FallarborTown_XLS/text.inc"
+
+	.include "data/maps/LavaridgeTown_XLS/scripts.inc"
+	.include "data/maps/LavaridgeTown_XLS/text.inc"
+
+	.include "data/maps/DewfordTown_XLS/scripts.inc"
+	.include "data/maps/DewfordTown_XLS/text.inc"
+
+	.include "data/maps/OldaleTown_XLS/scripts.inc"
+	.include "data/maps/OldaleTown_XLS/text.inc"
+
+	.include "data/maps/LittlerootTown_XLS/scripts.inc"
+	.include "data/maps/LittlerootTown_XLS/text.inc"
+
+	.include "data/maps/EverGrandeCity_XLS/scripts.inc"
+	.include "data/maps/EverGrandeCity_XLS/text.inc"
+
+	.include "data/maps/SootopolisCity_XLS/scripts.inc"
+	.include "data/maps/SootopolisCity_XLS/text.inc"
+
+	.include "data/maps/MossdeepCity_XLS/scripts.inc"
+	.include "data/maps/MossdeepCity_XLS/text.inc"
+
+	.include "data/maps/LilycoveCity_XLS/scripts.inc"
+	.include "data/maps/LilycoveCity_XLS/text.inc"
+
+	.include "data/maps/FortreeCity_XLS/scripts.inc"
+	.include "data/maps/FortreeCity_XLS/text.inc"
+
+	.include "data/maps/RustboroCity_XLS/scripts.inc"
+	.include "data/maps/RustboroCity_XLS/text.inc"
+
+	.include "data/maps/MauvilleCity_XLS/scripts.inc"
+	.include "data/maps/MauvilleCity_XLS/text.inc"
+
+	.include "data/maps/SlateportCity_XLS/scripts.inc"
+	.include "data/maps/SlateportCity_XLS/text.inc"
+
+	.include "data/maps/PetalburgCity_XLS/scripts.inc"
+	.include "data/maps/PetalburgCity_XLS/text.inc"
+
+	.include "data/maps/Route130_XLS/scripts.inc"
+	.include "data/maps/Route130_XLS/text.inc"
+
+	.include "data/maps/Route130_MirageIsland_XLS/scripts.inc"
+	.include "data/maps/Route130_MirageIsland_XLS/text.inc"
+
+	.include "data/maps/Route117_XLS/scripts.inc"
+	.include "data/maps/Route117_XLS/text.inc"
+
+	.include "data/maps/Route118_XLS/scripts.inc"
+	.include "data/maps/Route118_XLS/text.inc"
+
+	.include "data/maps/Route115_XLS/scripts.inc"
+	.include "data/maps/Route115_XLS/text.inc"
+
+	.include "data/maps/Route114_XLS/scripts.inc"
+	.include "data/maps/Route114_XLS/text.inc"
+
+	.include "data/maps/Route113_XLS/scripts.inc"
+	.include "data/maps/Route113_XLS/text.inc"
+
+	.include "data/maps/Route111_XLS/scripts.inc"
+	.include "data/maps/Route111_XLS/text.inc"
+
+	.include "data/maps/Route112_XLS/scripts.inc"
+	.include "data/maps/Route112_XLS/text.inc"
+
+	.include "data/maps/Route110_XLS/scripts.inc"
+	.include "data/maps/Route110_XLS/text.inc"
+
+	.include "data/maps/Route109_XLS/scripts.inc"
+	.include "data/maps/Route109_XLS/text.inc"
+
+	.include "data/maps/Route108_XLS/scripts.inc"
+	.include "data/maps/Route108_XLS/text.inc"
+
+	.include "data/maps/Route107_XLS/scripts.inc"
+	.include "data/maps/Route107_XLS/text.inc"
+
+	.include "data/maps/Route106_XLS/scripts.inc"
+	.include "data/maps/Route106_XLS/text.inc"
+
+	.include "data/maps/Route119_XLS/scripts.inc"
+	.include "data/maps/Route119_XLS/text.inc"
+
+	.include "data/maps/Route120_XLS/scripts.inc"
+	.include "data/maps/Route120_XLS/text.inc"
+
+	.include "data/maps/Route121_XLS/scripts.inc"
+	.include "data/maps/Route121_XLS/text.inc"
+
+	.include "data/maps/Route122_XLS/scripts.inc"
+	.include "data/maps/Route122_XLS/text.inc"
+
+	.include "data/maps/Route123_XLS/scripts.inc"
+	.include "data/maps/Route123_XLS/text.inc"

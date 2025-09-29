@@ -1,0 +1,33 @@
+{
+  "id": "MAP_ROUTE121_XLS",
+  "name": "Route121_XLS",
+  "layout": "LAYOUT_ROUTE121_XLS",
+  "music": "MUS_ROUTE120",
+  "region_map_section": "MAPSEC_ROUTE_121",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE120_XLS",
+      "offset": -80,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE122_XLS",
+      "offset": 20,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_LILYCOVE_CITY_XLS",
+      "offset": -10,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

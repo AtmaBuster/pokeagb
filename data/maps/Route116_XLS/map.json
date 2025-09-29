@@ -1,0 +1,43 @@
+{
+  "id": "MAP_ROUTE116_XLS",
+  "name": "Route116_XLS",
+  "layout": "LAYOUT_ROUTE116_XLS",
+  "music": "MUS_ROUTE104",
+  "region_map_section": "MAPSEC_ROUTE_116",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_RUSTBORO_CITY_XLS",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_VERDANTURF_TOWN_XLS",
+      "offset": 80,
+      "direction": "down"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 45,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE116_XLS",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 63,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_VERDANTURF_TOWN_XLS",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

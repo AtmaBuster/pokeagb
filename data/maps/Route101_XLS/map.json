@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE101_XLS",
+  "name": "Route101_XLS",
+  "layout": "LAYOUT_ROUTE101_XLS",
+  "music": "MUS_ROUTE101",
+  "region_map_section": "MAPSEC_ROUTE_101",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_OLDALE_TOWN_XLS",
+      "offset": 0,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_LITTLEROOT_TOWN_XLS",
+      "offset": 0,
+      "direction": "down"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

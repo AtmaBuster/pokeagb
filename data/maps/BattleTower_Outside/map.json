@@ -84,6 +84,13 @@
       "elevation": 0,
       "dest_map": "MAP_BATTLE_TOWER_LOBBY",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 17,
+      "y": 18,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE104_XLS",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

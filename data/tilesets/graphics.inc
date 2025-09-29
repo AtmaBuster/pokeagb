@@ -1460,3 +1460,117 @@ gTilesetPalettes_BattleTower:: @ 8259A1C
 	.incbin "data/tilesets/secondary/battle_tower/palettes/13.gbapal"
 	.incbin "data/tilesets/secondary/battle_tower/palettes/14.gbapal"
 	.incbin "data/tilesets/secondary/battle_tower/palettes/15.gbapal"
+
+	.align 2
+gTilesetPalettes_GeneralXLS::
+	.incbin "data/tilesets/primary/general_xls/palettes/00.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/01.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/02.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/03.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/04.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/05.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/06.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/07.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/08.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/09.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/10.gbapal"
+	.incbin "data/tilesets/primary/general_xls/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_GeneralXLS::
+	.incbin "data/tilesets/primary/general_xls/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_RustboroXLS::
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/rustboro_xls/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_RustboroXLS::
+	.incbin "data/tilesets/secondary/rustboro_xls/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_MauvilleXLS::
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/mauville_xls/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_MauvilleXLS::
+	.incbin "data/tilesets/secondary/mauville_xls/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_FallarborXLS::
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/fallarbor_xls/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_FallarborXLS::
+	.incbin "data/tilesets/secondary/fallarbor_xls/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_LavaridgeXLS::
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_xls/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_LavaridgeXLS::
+	.incbin "data/tilesets/secondary/lavaridge_xls/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_LilycoveXLS::
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_xls/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_LilycoveXLS::
+	.incbin "data/tilesets/secondary/lilycove_xls/tiles.4bpp.lz"

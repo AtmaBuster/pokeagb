@@ -33,7 +33,8 @@
     "gMapGroup_IndoorRoute113",
     "gMapGroup_IndoorRoute123",
     "gMapGroup_IndoorRoute119",
-    "gMapGroup_IndoorRoute124"
+    "gMapGroup_IndoorRoute124",
+    "gMapGroup_XLS"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -496,5 +497,48 @@
   ],
   "gMapGroup_IndoorRoute124": [
     "Route124_DivingTreasureHuntersHouse"
+  ],
+  "gMapGroup_XLS": [
+    "PetalburgCity_XLS",
+    "SlateportCity_XLS",
+    "MauvilleCity_XLS",
+    "RustboroCity_XLS",
+    "FortreeCity_XLS",
+    "LilycoveCity_XLS",
+    "MossdeepCity_XLS",
+    "SootopolisCity_XLS",
+    "EverGrandeCity_XLS",
+    "LittlerootTown_XLS",
+    "OldaleTown_XLS",
+    "DewfordTown_XLS",
+    "LavaridgeTown_XLS",
+    "FallarborTown_XLS",
+    "VerdanturfTown_XLS",
+    "PacifidlogTown_XLS",
+    "Route101_XLS",
+    "Route102_XLS",
+    "Route103_XLS",
+    "Route104_XLS",
+    "Route105_XLS",
+    "Route106_XLS",
+    "Route107_XLS",
+    "Route108_XLS",
+    "Route109_XLS",
+    "Route110_XLS",
+    "Route111_XLS",
+    "Route112_XLS",
+    "Route113_XLS",
+    "Route114_XLS",
+    "Route115_XLS",
+    "Route116_XLS",
+    "Route117_XLS",
+    "Route118_XLS",
+    "Route119_XLS",
+    "Route120_XLS",
+    "Route121_XLS",
+    "Route122_XLS",
+    "Route123_XLS",
+    "Route130_XLS",
+    "Route130_MirageIsland_XLS"
   ]
 }
