@@ -12,7 +12,7 @@ LittlerootTown_BrendansHouse_2F_OnTransition:: @ 81527AF
 	end
 
 LittlerootTown_BrendansHouse_2F_EventScript_RivalCheckingNotebook:: @ 81527CE
-	setobjectxyperm 1, 1, 2
+	setobjectxyperm 1, 7, 2
 	setobjectmovementtype 1, 7
 	return
 

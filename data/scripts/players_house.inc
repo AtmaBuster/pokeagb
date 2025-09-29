@@ -80,7 +80,7 @@ LittlerootTown_BrendansHouse_2F_EventScript_1B6A31:: @ 81B6A31
 	addobject VAR_0x8008
 	applymovement VAR_0x8008, LittlerootTown_BrendansHouse_2F_Movement_1B6AA2
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestRight
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestLeft
 	waitmovement 0
 	msgbox PlayersHouse_2F_Text_HowDoYouLikeYourRoom, MSGBOX_DEFAULT
 	closemessage
@@ -93,7 +93,7 @@ LittlerootTown_BrendansHouse_2F_EventScript_1B6A61:: @ 81B6A61
 	addobject VAR_0x8008
 	applymovement VAR_0x8008, LittlerootTown_BrendansHouse_2F_Movement_1B6AAD
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestLeft
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestRight
 	waitmovement 0
 	msgbox PlayersHouse_2F_Text_HowDoYouLikeYourRoom, MSGBOX_DEFAULT
 	closemessage
@@ -118,14 +118,14 @@ LittlerootTown_BrendansHouse_2F_EventScript_1B6A9B:: @ 81B6A9B
 LittlerootTown_BrendansHouse_2F_Movement_1B6AA2:: @ 81B6AA2
 	delay_8
 	walk_down
-	walk_in_place_fastest_left
+	walk_in_place_fastest_right
 	delay_16
 	delay_8
-	walk_left
+	walk_right
 	step_end
 
 LittlerootTown_BrendansHouse_2F_Movement_1B6AA9:: @ 81B6AA9
-	walk_right
+	walk_left
 	walk_up
 	delay_8
 	step_end
@@ -133,14 +133,14 @@ LittlerootTown_BrendansHouse_2F_Movement_1B6AA9:: @ 81B6AA9
 LittlerootTown_BrendansHouse_2F_Movement_1B6AAD:: @ 81B6AAD
 	delay_8
 	walk_down
-	walk_in_place_fastest_right
+	walk_in_place_fastest_left
 	delay_16
 	delay_8
-	walk_right
+	walk_left
 	step_end
 
 LittlerootTown_BrendansHouse_2F_Movement_1B6AB4:: @ 81B6AB4
-	walk_left
+	walk_right
 	walk_up
 	delay_8
 	step_end
@@ -152,7 +152,7 @@ LittlerootTown_MaysHouse_1F_EventScript_1B6AB8:: @ 81B6AB8
 	end
 
 PlayersHouse_1F_EventScript_PetalburgGymReportMale:: @ 81B6ABF
-	applymovement VAR_0x8005, Common_Movement_WalkInPlaceFastestRight
+	applymovement VAR_0x8005, Common_Movement_WalkInPlaceFastestLeft
 	waitmovement 0
 	call LittlerootTown_BrendansHouse_1F_EventScript_1B6B9D
 	applymovement LOCALID_PLAYER, LittlerootTown_BrendansHouse_1F_Movement_1B6CCC
@@ -165,7 +165,7 @@ PlayersHouse_1F_EventScript_PetalburgGymReportMale:: @ 81B6ABF
 	applymovement LOCALID_PLAYER, LittlerootTown_BrendansHouse_1F_Movement_1B6CD2
 	waitmovement 0
 	call LittlerootTown_BrendansHouse_1F_EventScript_1B6BBE
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestLeft
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestRight
 	waitmovement 0
 	msgbox PlayersHouse_1F_Text_ItsOverWeMissedHim, MSGBOX_DEFAULT
 	msgbox PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor, MSGBOX_DEFAULT
@@ -177,7 +177,7 @@ PlayersHouse_1F_EventScript_PetalburgGymReportMale:: @ 81B6ABF
 	end
 
 LittlerootTown_MaysHouse_1F_EventScript_1B6B2E:: @ 81B6B2E
-	applymovement VAR_0x8005, Common_Movement_WalkInPlaceFastestLeft
+	applymovement VAR_0x8005, Common_Movement_WalkInPlaceFastestRight
 	waitmovement 0
 	call LittlerootTown_MaysHouse_1F_EventScript_1B6B9D
 	applymovement LOCALID_PLAYER, LittlerootTown_MaysHouse_1F_Movement_1B6CD4
@@ -190,7 +190,7 @@ LittlerootTown_MaysHouse_1F_EventScript_1B6B2E:: @ 81B6B2E
 	applymovement LOCALID_PLAYER, LittlerootTown_MaysHouse_1F_Movement_1B6CDA
 	waitmovement 0
 	call LittlerootTown_MaysHouse_1F_EventScript_1B6BBE
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestRight
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestLeft
 	waitmovement 0
 	msgbox PlayersHouse_1F_Text_ItsOverWeMissedHim, MSGBOX_DEFAULT
 	msgbox PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor, MSGBOX_DEFAULT
@@ -224,25 +224,25 @@ LittlerootTown_MaysHouse_1F_EventScript_1B6BBE:: @ 81B6BBE
 	return
 
 LittlerootTown_BrendansHouse_1F_Movement_1B6BDB:: @ 81B6BDB
-	walk_left
-	walk_in_place_fastest_right
+	walk_right
+	walk_in_place_fastest_left
 	step_end
 
 LittlerootTown_MaysHouse_1F_Movement_1B6BDE:: @ 81B6BDE
-	walk_right
-	walk_in_place_fastest_left
-	step_end
-
-LittlerootTown_BrendansHouse_1F_Movement_1B6BE1:: @ 81B6BE1
 	walk_left
-	walk_down
 	walk_in_place_fastest_right
 	step_end
 
-LittlerootTown_MaysHouse_1F_Movement_1B6BE5:: @ 81B6BE5
+LittlerootTown_BrendansHouse_1F_Movement_1B6BE1:: @ 81B6BE1
 	walk_right
 	walk_down
 	walk_in_place_fastest_left
+	step_end
+
+LittlerootTown_MaysHouse_1F_Movement_1B6BE5:: @ 81B6BE5
+	walk_left
+	walk_down
+	walk_in_place_fastest_right
 	step_end
 
 LittlerootTown_BrendansHouse_1F_EventScript_1B6BE9:: @ 81B6BE9
@@ -327,25 +327,25 @@ LittlerootTown_MaysHouse_1F_EventScript_1B6CB9:: @ 81B6CB9
 LittlerootTown_BrendansHouse_1F_Movement_1B6CCC:: @ 81B6CCC
 	walk_down
 	walk_down
-	walk_left
-	walk_left
-	walk_left
+	walk_right
+	walk_right
+	walk_right
 	step_end
 
 LittlerootTown_BrendansHouse_1F_Movement_1B6CD2:: @ 81B6CD2
-	walk_left
+	walk_right
 	step_end
 
 LittlerootTown_MaysHouse_1F_Movement_1B6CD4:: @ 81B6CD4
 	walk_down
 	walk_down
-	walk_right
-	walk_right
-	walk_right
+	walk_left
+	walk_left
+	walk_left
 	step_end
 
 LittlerootTown_MaysHouse_1F_Movement_1B6CDA:: @ 81B6CDA
-	walk_right
+	walk_left
 	step_end
 
 LittlerootTown_BrendansHouse_1F_Movement_1B6CDC:: @ 81B6CDC

@@ -503,8 +503,8 @@
       "dest_warp_id": "2"
     },
     {
-      "x": 21,
-      "y": 46,
+      "x": -2,
+      "y": 0,
       "elevation": 0,
       "dest_map": "MAP_SLATEPORT_CITY_HOUSE2",
       "dest_warp_id": "0"

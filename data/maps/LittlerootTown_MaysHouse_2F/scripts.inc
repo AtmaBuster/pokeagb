@@ -12,7 +12,7 @@ LittlerootTown_MaysHouse_2F_OnTransition:: @ 8152A5B
 	end
 
 LittlerootTown_MaysHouse_2F_EventScript_RivalCheckingNotebook:: @ 8152A7A
-	setobjectxyperm 1, 7, 2
+	setobjectxyperm 1, 1, 2
 	setobjectmovementtype 1, 7
 	return
 
@@ -56,11 +56,11 @@ RivalsHouse_2F_EventScript_May:: @ 8152AD4
 	msgbox RivalsHouse_2F_Text_MayWhoAreYou, MSGBOX_DEFAULT
 	closemessage
 	compare VAR_FACING, 4
-	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B29
+	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B3F
 	compare VAR_FACING, 2
 	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B34
 	compare VAR_FACING, 3
-	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B3F
+	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B29
 	return
 
 LittlerootTown_BrendansHouse_2F_EventScript_152B29:: @ 8152B29
@@ -90,11 +90,11 @@ RivalsHouse_2F_EventScript_Brendan:: @ 8152B4A
 	msgbox RivalsHouse_2F_Text_BrendanWhoAreYou, MSGBOX_DEFAULT
 	closemessage
 	compare VAR_FACING, 4
-	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B9F
+	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152BAA
 	compare VAR_FACING, 2
 	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B9F
 	compare VAR_FACING, 3
-	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152BAA
+	call_if_eq LittlerootTown_BrendansHouse_2F_EventScript_152B9F
 	return
 
 LittlerootTown_BrendansHouse_2F_EventScript_152B9F:: @ 8152B9F
@@ -139,48 +139,48 @@ RivalsHouse_2F_EventScript_BrendanWhereShouldIGoNext:: @ 8152C08
 
 LittlerootTown_BrendansHouse_2F_Movement_152C11:: @ 8152C11
 	walk_down
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	walk_up
 	walk_up
 	delay_8
 	step_end
 
 LittlerootTown_BrendansHouse_2F_Movement_152C1C:: @ 8152C1C
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	walk_up
 	delay_8
 	step_end
 
 LittlerootTown_BrendansHouse_2F_Movement_152C25:: @ 8152C25
 	walk_down
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	walk_up
 	walk_up
 	delay_8
 	step_end
 
 LittlerootTown_BrendansHouse_2F_Movement_152C30:: @ 8152C30
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	walk_up
 	delay_8
 	step_end

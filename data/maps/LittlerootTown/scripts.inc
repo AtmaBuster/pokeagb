@@ -35,7 +35,7 @@ LittlerootTown_EventScript_SetExitedHouseAfterLatiSSTicketEvent:: @ 814D570
 	return
 
 LittlerootTown_EventScript_MoveMomToMaysDoor:: @ 814D57B
-	setobjectxyperm 4, 14, 8
+	setobjectxyperm 4, 5, 8
 	return
 
 LittlerootTown_EventScript_SetTwinPos:: @ 814D583
@@ -61,11 +61,11 @@ LittlerootTown_EventScript_SetMomStandingInFrontOfDoorPos:: @ 814D5A6
 	return
 
 LittlerootTown_EventScript_SetMomInFrontOfDoorMale:: @ 814D5C5
-	setobjectxyperm 4, 5, 9
+	setobjectxyperm 4, 14, 9
 	return
 
 LittlerootTown_EventScript_SetMomInFrontOfDoorFemale:: @ 814D5CD
-	setobjectxyperm 4, 14, 9
+	setobjectxyperm 4, 5, 9
 	return
 
 LittlerootTown_OnFrame:: @ 814D5D5
@@ -76,22 +76,22 @@ LittlerootTown_OnFrame:: @ 814D5D5
 
 LittlerootTown_EventScript_StepOffTruckMale:: @ 814D5EF
 	lockall
-	setvar VAR_0x8004, 5
+	setvar VAR_0x8004, 14
 	setvar VAR_0x8005, 8
 	call LittlerootTown_EventScript_GoInsideWithMom
 	setflag FLAG_HIDE_MOVING_TRUCK_BRENDAN
-	warpsilent MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F, 255, 8, 8
+	warpsilent MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F, 255, 2, 8
 	waitstate
 	releaseall
 	end
 
 LittlerootTown_EventScript_StepOffTruckFemale:: @ 814D60D
 	lockall
-	setvar VAR_0x8004, 14
+	setvar VAR_0x8004, 5
 	setvar VAR_0x8005, 8
 	call LittlerootTown_EventScript_GoInsideWithMom
 	setflag FLAG_HIDE_MOVING_TRUCK_MAY
-	warpsilent MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F, 255, 2, 8
+	warpsilent MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F, 255, 8, 8
 	waitstate
 	releaseall
 	end
@@ -404,27 +404,27 @@ LittlerootTown_EventScript_GiveRunningShoesTrigger5:: @ 814D8AA
 
 LittlerootTown_EventScript_GiveRunningShoesTrigger:: @ 814D8B6
 	checkplayergender
-	compare VAR_RESULT, 0
-	call_if_eq LittlerootTown_EventScript_MomNoticePlayerMale
 	compare VAR_RESULT, 1
+	call_if_eq LittlerootTown_EventScript_MomNoticePlayerMale
+	compare VAR_RESULT, 0
 	call_if_eq LittlerootTown_EventScript_MomNoticePlayerFemale
 	checkplayergender
-	compare VAR_RESULT, 0
-	call_if_eq LittlerootTown_EventScript_SetHomeDoorCoordsMale
 	compare VAR_RESULT, 1
+	call_if_eq LittlerootTown_EventScript_SetHomeDoorCoordsMale
+	compare VAR_RESULT, 0
 	call_if_eq LittlerootTown_EventScript_SetHomeDoorCoordsFemale
 	msgbox LittlerootTown_Text_WaitPlayer, MSGBOX_DEFAULT
 	closemessage
 	checkplayergender
-	compare VAR_RESULT, 0
-	call_if_eq LittlerootTown_EventScript_MomApproachPlayerMale
 	compare VAR_RESULT, 1
+	call_if_eq LittlerootTown_EventScript_MomApproachPlayerMale
+	compare VAR_RESULT, 0
 	call_if_eq LittlerootTown_EventScript_MomApproachPlayerFemale
 	call LittlerootTown_EventScript_GiveRunningShoes
 	checkplayergender
-	compare VAR_RESULT, 0
-	call_if_eq LittlerootTown_EventScript_MomReturnHomeMale
 	compare VAR_RESULT, 1
+	call_if_eq LittlerootTown_EventScript_MomReturnHomeMale
+	compare VAR_RESULT, 0
 	call_if_eq LittlerootTown_EventScript_MomReturnHomeFemale
 	goto LittlerootTown_EventScript_SetReceivedRunningShoes
 	end
@@ -839,9 +839,9 @@ LittlerootTown_EventScript_Mom:: @ 814DCE2
 	lock
 	faceplayer
 	checkplayergender
-	compare VAR_RESULT, 0
-	call_if_eq LittlerootTown_EventScript_SetHomeDoorCoordsMale
 	compare VAR_RESULT, 1
+	call_if_eq LittlerootTown_EventScript_SetHomeDoorCoordsMale
+	compare VAR_RESULT, 0
 	call_if_eq LittlerootTown_EventScript_SetHomeDoorCoordsFemale
 	call LittlerootTown_EventScript_GiveRunningShoes
 	applymovement 4, Common_Movement_WalkInPlaceFastestUp

@@ -22,7 +22,7 @@ LittlerootTown_MaysHouse_1F_EventScript_CheckShowShoesManual:: @ 81528B1
 	return
 
 LittlerootTown_MaysHouse_1F_EventScript_ShowRunningShoesManual:: @ 81528BE
-	setmetatile 6, 7, METATILE_BrendansMaysHouse_BookOnTable, 1
+	setmetatile 3, 7, METATILE_BrendansMaysHouse_BookOnTable, 1
 	return
 
 LittlerootTown_MaysHouse_1F_OnTransition:: @ 81528C8
@@ -35,17 +35,17 @@ LittlerootTown_MaysHouse_1F_OnTransition:: @ 81528C8
 	end
 
 LittlerootTown_MaysHouse_1F_EventScript_MoveMomToStairs:: @ 81528EA
-	setobjectxyperm 1, 2, 4
+	setobjectxyperm 1, 8, 4
 	setobjectmovementtype 1, 7
 	return
 
 LittlerootTown_MaysHouse_1F_EventScript_MoveMomToTV:: @ 81528F6
-	setobjectxyperm 1, 6, 5
+	setobjectxyperm 1, 4, 5
 	setobjectmovementtype 1, 7
 	return
 
 LittlerootTown_MaysHouse_1F_EventScript_MoveMomToDoor:: @ 8152902
-	setobjectxyperm 1, 1, 8
+	setobjectxyperm 1, 9, 8
 	setobjectmovementtype 1, 7
 	return
 
@@ -64,7 +64,7 @@ LittlerootTown_MaysHouse_1F_EventScript_GoUpstairsToSetClock:: @ 8152938
 	applymovement LOCALID_PLAYER, LittlerootTown_MaysHouse_1F_Movement_PushTowardStairs
 	applymovement 1, LittlerootTown_MaysHouse_1F_Movement_PushTowardStairs
 	waitmovement 0
-	warp MAP_LITTLEROOT_TOWN_MAYS_HOUSE_2F, 255, 1, 1
+	warp MAP_LITTLEROOT_TOWN_MAYS_HOUSE_2F, 255, 7, 1
 	waitstate
 	releaseall
 	end
@@ -76,13 +76,13 @@ LittlerootTown_MaysHouse_1F_Movement_PushTowardStairs:: @ 815295E
 LittlerootTown_MaysHouse_1F_EventScript_EnterHouseMovingIn:: @ 8152960
 	lockall
 	setvar VAR_0x8004, 1
-	setvar VAR_0x8005, 1
+	setvar VAR_0x8005, 0
 	goto PlayersHouse_1F_EventScript_EnterHouseMovingIn
 	end
 
 LittlerootTown_MaysHouse_1F_EventScript_PetalburgGymReport:: @ 8152971
 	lockall
-	setvar VAR_0x8004, 1
+	setvar VAR_0x8004, 0
 	setvar VAR_0x8005, 1
 	goto LittlerootTown_MaysHouse_1F_EventScript_1B6B2E
 	end
@@ -94,7 +94,7 @@ LittlerootTown_MaysHouse_1F_EventScript_YoureNewNeighbor:: @ 8152982
 	waitmovement 0
 	applymovement 4, Common_Movement_Delay48
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestRight
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestLeft
 	applymovement 4, LittlerootTown_MaysHouse_1F_Movement_RivalMomApproach
 	waitmovement 0
 	special GetRivalSonDaughterString
@@ -106,11 +106,11 @@ LittlerootTown_MaysHouse_1F_EventScript_YoureNewNeighbor:: @ 8152982
 
 LittlerootTown_MaysHouse_1F_Movement_RivalMomApproach:: @ 81529C0
 	walk_down
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	step_end
 
 @ 81529C7
@@ -160,8 +160,8 @@ LittlerootTown_BrendansHouse_1F_EventScript_WhereHasHusbandGone:: @ 8152A2B
 LittlerootTown_MaysHouse_1F_EventScript_GoSeeRoom:: @ 8152A35
 	lockall
 	setvar VAR_0x8004, 1
-	setvar VAR_0x8005, 1
-	applymovement VAR_0x8004, Common_Movement_WalkInPlaceFastestRight
+	setvar VAR_0x8005, 0
+	applymovement VAR_0x8004, Common_Movement_WalkInPlaceFastestLeft
 	waitmovement 0
 	goto PlayersHouse_1F_EventScript_MomGoSeeRoom
 	end

@@ -31,7 +31,7 @@ InsideOfTruck_EventScript_15FC45:: @ 815FC45
 	setflag FLAG_HIDE_BRENDAN_MOM
 	setflag FLAG_HIDE_BRENDAN_UPSTAIRS
 	setvar VAR_LITTLEROOT_HOUSES_STATE_2, 1
-	setdynamicwarp MAP_LITTLEROOT_TOWN, 255, 3, 10
+	setdynamicwarp MAP_LITTLEROOT_TOWN, 255, 12, 10
 	releaseall
 	end
 
@@ -43,7 +43,7 @@ InsideOfTruck_EventScript_15FC68:: @ 815FC68
 	setflag FLAG_HIDE_MAY_MOM
 	setflag FLAG_HIDE_MAY_UPSTAIRS
 	setvar VAR_LITTLEROOT_HOUSES_STATE, 1
-	setdynamicwarp MAP_LITTLEROOT_TOWN, 255, 12, 10
+	setdynamicwarp MAP_LITTLEROOT_TOWN, 255, 3, 10
 	releaseall
 	end
 
