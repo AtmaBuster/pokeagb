@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE108_FINAL",
+  "name": "Route108_Final",
+  "layout": "LAYOUT_ROUTE108_FINAL",
+  "music": "MUS_ROUTE104",
+  "region_map_section": "MAPSEC_ROUTE_108",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE107_FINAL",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE109_FINAL",
+      "offset": -40,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

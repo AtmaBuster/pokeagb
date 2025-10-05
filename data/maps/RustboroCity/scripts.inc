@@ -174,7 +174,7 @@ RustboroCity_EventScript_StolenGoodsScene:: @ 814C4F4
 	applymovement 9, RustboroCity_Movement_EmployeeChaseGrunt2
 	waitmovement 0
 	removeobject 9
-	setobjectxyperm 9, 30, 10
+	setobjectxyperm 9, 28, 10
 	clearflag FLAG_HIDE_DEVON_RUSTBORO
 	setflag FLAG_DEVON_GOODS_STOLEN
 	setvar VAR_RUSTBORO_STATE, 2

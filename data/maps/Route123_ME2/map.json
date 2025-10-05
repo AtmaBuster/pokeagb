@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE123_ME2",
+  "name": "Route123_ME2",
+  "layout": "LAYOUT_ROUTE123_ME2",
+  "music": "MUS_ROUTE122",
+  "region_map_section": "MAPSEC_ROUTE_123",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE118_ME2",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE122_ME2",
+      "offset": 100,
+      "direction": "up"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

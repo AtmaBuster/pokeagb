@@ -470,3 +470,195 @@ gMetatiles_LilycoveXLS::
 	.align 1
 gMetatileAttributes_LilycoveXLS::
 	.incbin "data/tilesets/secondary/lilycove_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_FortreeXLS::
+	.incbin "data/tilesets/secondary/fortree_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_FortreeXLS::
+	.incbin "data/tilesets/secondary/fortree_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_DewfordXLS::
+	.incbin "data/tilesets/secondary/dewford_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_DewfordXLS::
+	.incbin "data/tilesets/secondary/dewford_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_SlateportXLS::
+	.incbin "data/tilesets/secondary/slateport_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_SlateportXLS::
+	.incbin "data/tilesets/secondary/slateport_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_PetalburgXLS::
+	.incbin "data/tilesets/secondary/petalburg_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_PetalburgXLS::
+	.incbin "data/tilesets/secondary/petalburg_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_MossdeepXLS::
+	.incbin "data/tilesets/secondary/mossdeep_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_MossdeepXLS::
+	.incbin "data/tilesets/secondary/mossdeep_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_EverGrandeXLS::
+	.incbin "data/tilesets/secondary/ever_grande_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_EverGrandeXLS::
+	.incbin "data/tilesets/secondary/ever_grande_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_PacifidlogXLS::
+	.incbin "data/tilesets/secondary/pacifidlog_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_PacifidlogXLS::
+	.incbin "data/tilesets/secondary/pacifidlog_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_SootopolisXLS::
+	.incbin "data/tilesets/secondary/sootopolis_xls/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_SootopolisXLS::
+	.incbin "data/tilesets/secondary/sootopolis_xls/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_PetalburgFinal::
+	.incbin "data/tilesets/secondary/petalburg_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_PetalburgFinal::
+	.incbin "data/tilesets/secondary/petalburg_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_SlateportFinal::
+	.incbin "data/tilesets/secondary/slateport_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_SlateportFinal::
+	.incbin "data/tilesets/secondary/slateport_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_GeneralFinal::
+	.incbin "data/tilesets/primary/general_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_GeneralFinal::
+	.incbin "data/tilesets/primary/general_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_MauvilleFinal::
+	.incbin "data/tilesets/secondary/mauville_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_MauvilleFinal::
+	.incbin "data/tilesets/secondary/mauville_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_RustboroFinal::
+	.incbin "data/tilesets/secondary/rustboro_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_RustboroFinal::
+	.incbin "data/tilesets/secondary/rustboro_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_FortreeFinal::
+	.incbin "data/tilesets/secondary/fortree_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_FortreeFinal::
+	.incbin "data/tilesets/secondary/fortree_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_LilycoveFinal::
+	.incbin "data/tilesets/secondary/lilycove_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_LilycoveFinal::
+	.incbin "data/tilesets/secondary/lilycove_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_MossdeepFinal::
+	.incbin "data/tilesets/secondary/mossdeep_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_MossdeepFinal::
+	.incbin "data/tilesets/secondary/mossdeep_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_SootopolisFinal::
+	.incbin "data/tilesets/secondary/sootopolis_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_SootopolisFinal::
+	.incbin "data/tilesets/secondary/sootopolis_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_EverGrandeFinal::
+	.incbin "data/tilesets/secondary/ever_grande_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_EverGrandeFinal::
+	.incbin "data/tilesets/secondary/ever_grande_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_DewfordFinal::
+	.incbin "data/tilesets/secondary/dewford_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_DewfordFinal::
+	.incbin "data/tilesets/secondary/dewford_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_LavaridgeFinal::
+	.incbin "data/tilesets/secondary/lavaridge_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_LavaridgeFinal::
+	.incbin "data/tilesets/secondary/lavaridge_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_FallarborFinal::
+	.incbin "data/tilesets/secondary/fallarbor_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_FallarborFinal::
+	.incbin "data/tilesets/secondary/fallarbor_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_PacifidlogFinal::
+	.incbin "data/tilesets/secondary/pacifidlog_final/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_PacifidlogFinal::
+	.incbin "data/tilesets/secondary/pacifidlog_final/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_RustboroME2::
+	.incbin "data/tilesets/secondary/rustboro_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_RustboroME2::
+	.incbin "data/tilesets/secondary/rustboro_me2/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_MauvilleME2::
+	.incbin "data/tilesets/secondary/mauville_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_MauvilleME2::
+	.incbin "data/tilesets/secondary/mauville_me2/metatile_attributes.bin"

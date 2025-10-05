@@ -3,7 +3,7 @@
   "name": "RustboroCity_CuttersHouse",
   "layout": "LAYOUT_RUSTBORO_CITY_CUTTERS_HOUSE",
   "music": "MUS_RUSTBORO",
-  "region_map_section": "MAPSEC_RUSTBORO_CITY",
+  "region_map_section": "MAPSEC_ROUTE_116",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",
@@ -43,15 +43,15 @@
       "x": 5,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_RUSTBORO_CITY",
-      "dest_warp_id": "8"
+      "dest_map": "MAP_ROUTE116",
+      "dest_warp_id": "1"
     },
     {
       "x": 6,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_RUSTBORO_CITY",
-      "dest_warp_id": "8"
+      "dest_map": "MAP_ROUTE116",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],

@@ -58,3 +58,18 @@ Route112_EventScript_1505B5:: @ 81505B5
 	trainerbattle_single TRAINER_CAROL, Route112_Text_1BB8F0, Route112_Text_1BB942
 	msgbox Route112_Text_1BB958, MSGBOX_AUTOCLOSE
 	end
+
+Route112_EventScript_GogglesGrunt::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_GO_GOGGLES, Route112_EventScript_GogglesGruntDone
+	msgbox Route112_Text_Goggles, MSGBOX_DEFAULT
+	giveitem ITEM_GO_GOGGLES
+	setflag FLAG_RECEIVED_GO_GOGGLES
+	release
+	end
+
+Route112_EventScript_GogglesGruntDone::
+	msgbox Route112_Text_Desert, MSGBOX_DEFAULT
+	release
+	end

@@ -25,3 +25,12 @@ Route112_Text_16FF19:: @ 816FF19
 Route112_Text_16FF64:: @ 816FF64
 	.string "ROUTE 112\n"
 	.string "{0x7B} LAVARIDGE TOWN$"
+
+Route112_Text_Desert::
+	.string "Grumble...\p"
+	.string "I want to look around in the desert...$"
+
+Route112_Text_Goggles::
+	.string "Grumble...\p"
+	.string "I want to look around in the desert...\p"
+	.string "Here, I don't need these.$"

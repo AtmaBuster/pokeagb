@@ -1294,8 +1294,8 @@
     {
       "id": "LAYOUT_RUSTURF_TUNNEL",
       "name": "RusturfTunnel_Layout",
-      "width": 36,
-      "height": 24,
+      "width": 30,
+      "height": 20,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_RusturfTunnel",
       "border_filepath": "data/layouts/RusturfTunnel/border.bin",
@@ -1354,7 +1354,7 @@
     {
       "id": "LAYOUT_PETALBURG_WOODS",
       "name": "PetalburgWoods_Layout",
-      "width": 48,
+      "width": 54,
       "height": 44,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Rustboro",
@@ -3337,7 +3337,7 @@
       "width": 40,
       "height": 80,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Dewford",
+      "secondary_tileset": "gTileset_DewfordXLS",
       "border_filepath": "data/layouts/Route105_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route105_XLS/map.bin"
     },
@@ -3367,7 +3367,7 @@
       "width": 50,
       "height": 20,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_PetalburgXLS",
       "border_filepath": "data/layouts/Route102_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route102_XLS/map.bin"
     },
@@ -3377,7 +3377,7 @@
       "width": 20,
       "height": 20,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_PetalburgXLS",
       "border_filepath": "data/layouts/Route101_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route101_XLS/map.bin"
     },
@@ -3387,7 +3387,7 @@
       "width": 20,
       "height": 40,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Pacifidlog",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
       "border_filepath": "data/layouts/PacifidlogTown_XLS/border.bin",
       "blockdata_filepath": "data/layouts/PacifidlogTown_XLS/map.bin"
     },
@@ -3437,7 +3437,7 @@
       "width": 20,
       "height": 20,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_PetalburgXLS",
       "border_filepath": "data/layouts/OldaleTown_XLS/border.bin",
       "blockdata_filepath": "data/layouts/OldaleTown_XLS/map.bin"
     },
@@ -3447,7 +3447,7 @@
       "width": 20,
       "height": 20,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_PetalburgXLS",
       "border_filepath": "data/layouts/LittlerootTown_XLS/border.bin",
       "blockdata_filepath": "data/layouts/LittlerootTown_XLS/map.bin"
     },
@@ -3457,7 +3457,7 @@
       "width": 40,
       "height": 80,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_MauvilleXLS",
+      "secondary_tileset": "gTileset_EverGrandeXLS",
       "border_filepath": "data/layouts/EverGrandeCity_XLS/border.bin",
       "blockdata_filepath": "data/layouts/EverGrandeCity_XLS/map.bin"
     },
@@ -3467,7 +3467,7 @@
       "width": 60,
       "height": 60,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Sootopolis",
+      "secondary_tileset": "gTileset_SootopolisXLS",
       "border_filepath": "data/layouts/SootopolisCity_XLS/border.bin",
       "blockdata_filepath": "data/layouts/SootopolisCity_XLS/map.bin"
     },
@@ -3477,7 +3477,7 @@
       "width": 80,
       "height": 40,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Mossdeep",
+      "secondary_tileset": "gTileset_MossdeepXLS",
       "border_filepath": "data/layouts/MossdeepCity_XLS/border.bin",
       "blockdata_filepath": "data/layouts/MossdeepCity_XLS/map.bin"
     },
@@ -3487,7 +3487,7 @@
       "width": 80,
       "height": 40,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Lilycove",
+      "secondary_tileset": "gTileset_LilycoveXLS",
       "border_filepath": "data/layouts/LilycoveCity_XLS/border.bin",
       "blockdata_filepath": "data/layouts/LilycoveCity_XLS/map.bin"
     },
@@ -3527,7 +3527,7 @@
       "width": 40,
       "height": 60,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Slateport",
+      "secondary_tileset": "gTileset_SlateportXLS",
       "border_filepath": "data/layouts/SlateportCity_XLS/border.bin",
       "blockdata_filepath": "data/layouts/SlateportCity_XLS/map.bin"
     },
@@ -3537,7 +3537,7 @@
       "width": 30,
       "height": 30,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_PetalburgXLS",
       "border_filepath": "data/layouts/PetalburgCity_XLS/border.bin",
       "blockdata_filepath": "data/layouts/PetalburgCity_XLS/map.bin"
     },
@@ -3547,7 +3547,7 @@
       "width": 80,
       "height": 40,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Pacifidlog",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
       "border_filepath": "data/layouts/Route130_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route130_XLS/map.bin"
     },
@@ -3557,7 +3557,7 @@
       "width": 80,
       "height": 40,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Pacifidlog",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
       "border_filepath": "data/layouts/Route130_MirageIsland_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route130_MirageIsland_XLS/map.bin"
     },
@@ -3647,7 +3647,7 @@
       "width": 40,
       "height": 60,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Slateport",
+      "secondary_tileset": "gTileset_SlateportXLS",
       "border_filepath": "data/layouts/Route109_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route109_XLS/map.bin"
     },
@@ -3657,7 +3657,7 @@
       "width": 60,
       "height": 20,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Slateport",
+      "secondary_tileset": "gTileset_SlateportXLS",
       "border_filepath": "data/layouts/Route108_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route108_XLS/map.bin"
     },
@@ -3667,7 +3667,7 @@
       "width": 60,
       "height": 20,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Dewford",
+      "secondary_tileset": "gTileset_DewfordXLS",
       "border_filepath": "data/layouts/Route107_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route107_XLS/map.bin"
     },
@@ -3677,7 +3677,7 @@
       "width": 80,
       "height": 20,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Dewford",
+      "secondary_tileset": "gTileset_DewfordXLS",
       "border_filepath": "data/layouts/Route106_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route106_XLS/map.bin"
     },
@@ -3687,7 +3687,7 @@
       "width": 40,
       "height": 140,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Fortree",
+      "secondary_tileset": "gTileset_FortreeXLS",
       "border_filepath": "data/layouts/Route119_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route119_XLS/map.bin"
     },
@@ -3697,7 +3697,7 @@
       "width": 40,
       "height": 100,
       "primary_tileset": "gTileset_GeneralXLS",
-      "secondary_tileset": "gTileset_Fortree",
+      "secondary_tileset": "gTileset_FortreeXLS",
       "border_filepath": "data/layouts/Route120_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route120_XLS/map.bin"
     },
@@ -3730,6 +3730,1106 @@
       "secondary_tileset": "gTileset_LilycoveXLS",
       "border_filepath": "data/layouts/Route123_XLS/border.bin",
       "blockdata_filepath": "data/layouts/Route123_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE124_XLS",
+      "name": "Route124_XLS_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route124_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route124_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE125_XLS",
+      "name": "Route125_XLS_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route125_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route125_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE126_XLS",
+      "name": "Route126_XLS_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route126_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route126_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE127_XLS",
+      "name": "Route127_XLS_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route127_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route127_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE128_XLS",
+      "name": "Route128_XLS_Layout",
+      "width": 120,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route128_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route128_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE129_XLS",
+      "name": "Route129_XLS_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route129_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route129_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE131_XLS",
+      "name": "Route131_XLS_Layout",
+      "width": 60,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route131_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route131_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE132_XLS",
+      "name": "Route132_XLS_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route132_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route132_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE133_XLS",
+      "name": "Route133_XLS_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route133_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route133_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE134_XLS",
+      "name": "Route134_XLS_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route134_XLS/border.bin",
+      "blockdata_filepath": "data/layouts/Route134_XLS/map.bin"
+    },
+    {
+      "id": "LAYOUT_PETALBURG_CITY_FINAL",
+      "name": "PetalburgCity_Final_Layout",
+      "width": 30,
+      "height": 30,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/PetalburgCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/PetalburgCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_PETALBURG_CITY_ME2",
+      "name": "PetalburgCity_ME2_Layout",
+      "width": 30,
+      "height": 30,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/PetalburgCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/PetalburgCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_ME2",
+      "name": "SlateportCity_ME2_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_SlateportXLS",
+      "border_filepath": "data/layouts/SlateportCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/SlateportCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_FINAL",
+      "name": "SlateportCity_Final_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_SlateportFinal",
+      "border_filepath": "data/layouts/SlateportCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/SlateportCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY_FINAL",
+      "name": "MauvilleCity_Final_Layout",
+      "width": 40,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MauvilleFinal",
+      "border_filepath": "data/layouts/MauvilleCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/MauvilleCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY_ME2",
+      "name": "MauvilleCity_ME2_Layout",
+      "width": 40,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MauvilleXLS",
+      "border_filepath": "data/layouts/MauvilleCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/MauvilleCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_FINAL",
+      "name": "RustboroCity_Final_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_RustboroFinal",
+      "border_filepath": "data/layouts/RustboroCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/RustboroCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_ME2",
+      "name": "RustboroCity_ME2_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_RustboroXLS",
+      "border_filepath": "data/layouts/RustboroCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/RustboroCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_FORTREE_CITY_ME2",
+      "name": "FortreeCity_ME2_Layout",
+      "width": 40,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/FortreeCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/FortreeCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_FORTREE_CITY_FINAL",
+      "name": "FortreeCity_Final_Layout",
+      "width": 40,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_FortreeFinal",
+      "border_filepath": "data/layouts/FortreeCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/FortreeCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_ME2",
+      "name": "LilycoveCity_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_LilycoveXLS",
+      "border_filepath": "data/layouts/LilycoveCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/LilycoveCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_FINAL",
+      "name": "LilycoveCity_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_LilycoveFinal",
+      "border_filepath": "data/layouts/LilycoveCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/LilycoveCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_ME2",
+      "name": "MossdeepCity_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/MossdeepCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/MossdeepCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_FINAL",
+      "name": "MossdeepCity_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MossdeepFinal",
+      "border_filepath": "data/layouts/MossdeepCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/MossdeepCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_ME2",
+      "name": "SootopolisCity_ME2_Layout",
+      "width": 60,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_SootopolisXLS",
+      "border_filepath": "data/layouts/SootopolisCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/SootopolisCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_FINAL",
+      "name": "SootopolisCity_Final_Layout",
+      "width": 60,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_SootopolisFinal",
+      "border_filepath": "data/layouts/SootopolisCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/SootopolisCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_ME2",
+      "name": "EverGrandeCity_ME2_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_EverGrandeXLS",
+      "border_filepath": "data/layouts/EverGrandeCity_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/EverGrandeCity_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_FINAL",
+      "name": "EverGrandeCity_Final_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_EverGrandeFinal",
+      "border_filepath": "data/layouts/EverGrandeCity_Final/border.bin",
+      "blockdata_filepath": "data/layouts/EverGrandeCity_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_ME2",
+      "name": "LittlerootTown_ME2_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/LittlerootTown_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/LittlerootTown_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_FINAL",
+      "name": "LittlerootTown_Final_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/LittlerootTown_Final/border.bin",
+      "blockdata_filepath": "data/layouts/LittlerootTown_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_OLDALE_TOWN_ME2",
+      "name": "OldaleTown_ME2_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/OldaleTown_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/OldaleTown_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_OLDALE_TOWN_FINAL",
+      "name": "OldaleTown_Final_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/OldaleTown_Final/border.bin",
+      "blockdata_filepath": "data/layouts/OldaleTown_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_DEWFORD_TOWN_ME2",
+      "name": "DewfordTown_ME2_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_Dewford",
+      "border_filepath": "data/layouts/DewfordTown_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/DewfordTown_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_DEWFORD_TOWN_FINAL",
+      "name": "DewfordTown_Final_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_DewfordFinal",
+      "border_filepath": "data/layouts/DewfordTown_Final/border.bin",
+      "blockdata_filepath": "data/layouts/DewfordTown_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN_ME2",
+      "name": "LavaridgeTown_ME2_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_LavaridgeXLS",
+      "border_filepath": "data/layouts/LavaridgeTown_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/LavaridgeTown_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN_FINAL",
+      "name": "LavaridgeTown_Final_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_LavaridgeFinal",
+      "border_filepath": "data/layouts/LavaridgeTown_Final/border.bin",
+      "blockdata_filepath": "data/layouts/LavaridgeTown_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN_FINAL",
+      "name": "FallarborTown_Final_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_FallarborFinal",
+      "border_filepath": "data/layouts/FallarborTown_Final/border.bin",
+      "blockdata_filepath": "data/layouts/FallarborTown_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN_ME2",
+      "name": "FallarborTown_ME2_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_FallarborXLS",
+      "border_filepath": "data/layouts/FallarborTown_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/FallarborTown_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_VERDANTURF_TOWN_FINAL",
+      "name": "VerdanturfTown_Final_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MauvilleFinal",
+      "border_filepath": "data/layouts/VerdanturfTown_Final/border.bin",
+      "blockdata_filepath": "data/layouts/VerdanturfTown_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_VERDANTURF_TOWN_ME2",
+      "name": "VerdanturfTown_ME2_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MauvilleXLS",
+      "border_filepath": "data/layouts/VerdanturfTown_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/VerdanturfTown_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_PACIFIDLOG_TOWN_ME2",
+      "name": "PacifidlogTown_ME2_Layout",
+      "width": 20,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/PacifidlogTown_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/PacifidlogTown_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_PACIFIDLOG_TOWN_FINAL",
+      "name": "PacifidlogTown_Final_Layout",
+      "width": 20,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PacifidlogFinal",
+      "border_filepath": "data/layouts/PacifidlogTown_Final/border.bin",
+      "blockdata_filepath": "data/layouts/PacifidlogTown_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE101_ME2",
+      "name": "Route101_ME2_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/Route101_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route101_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE102_ME2",
+      "name": "Route102_ME2_Layout",
+      "width": 50,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/Route102_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route102_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE103_ME2",
+      "name": "Route103_ME2_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/Route103_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route103_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE104_ME2",
+      "name": "Route104_ME2_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_RustboroME2",
+      "border_filepath": "data/layouts/Route104_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route104_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE105_ME2",
+      "name": "Route105_ME2_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_DewfordXLS",
+      "border_filepath": "data/layouts/Route105_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route105_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE106_ME2",
+      "name": "Route106_ME2_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_DewfordXLS",
+      "border_filepath": "data/layouts/Route106_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route106_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE107_ME2",
+      "name": "Route107_ME2_Layout",
+      "width": 60,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_DewfordXLS",
+      "border_filepath": "data/layouts/Route107_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route107_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE108_ME2",
+      "name": "Route108_ME2_Layout",
+      "width": 60,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_SlateportXLS",
+      "border_filepath": "data/layouts/Route108_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route108_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE109_ME2",
+      "name": "Route109_ME2_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_SlateportXLS",
+      "border_filepath": "data/layouts/Route109_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route109_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_ME2",
+      "name": "Route110_ME2_Layout",
+      "width": 40,
+      "height": 100,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MauvilleME2",
+      "border_filepath": "data/layouts/Route110_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route110_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE111_ME2",
+      "name": "Route111_ME2_Layout",
+      "width": 40,
+      "height": 140,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MauvilleXLS",
+      "border_filepath": "data/layouts/Route111_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route111_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE112_ME2",
+      "name": "Route112_ME2_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_LavaridgeXLS",
+      "border_filepath": "data/layouts/Route112_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route112_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE113_ME2",
+      "name": "Route113_ME2_Layout",
+      "width": 100,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_FallarborXLS",
+      "border_filepath": "data/layouts/Route113_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route113_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE114_ME2",
+      "name": "Route114_ME2_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_FallarborXLS",
+      "border_filepath": "data/layouts/Route114_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route114_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE115_ME2",
+      "name": "Route115_ME2_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_FallarborXLS",
+      "border_filepath": "data/layouts/Route115_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route115_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE116_ME2",
+      "name": "Route116_ME2_Layout",
+      "width": 100,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_RustboroXLS",
+      "border_filepath": "data/layouts/Route116_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route116_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE117_ME2",
+      "name": "Route117_ME2_Layout",
+      "width": 60,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MauvilleXLS",
+      "border_filepath": "data/layouts/Route117_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route117_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE118_ME2",
+      "name": "Route118_ME2_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MauvilleXLS",
+      "border_filepath": "data/layouts/Route118_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route118_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE119_ME2",
+      "name": "Route119_ME2_Layout",
+      "width": 40,
+      "height": 140,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_FortreeXLS",
+      "border_filepath": "data/layouts/Route119_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route119_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE120_ME2",
+      "name": "Route120_ME2_Layout",
+      "width": 40,
+      "height": 100,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_FortreeXLS",
+      "border_filepath": "data/layouts/Route120_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route120_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE121_ME2",
+      "name": "Route121_ME2_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_LilycoveXLS",
+      "border_filepath": "data/layouts/Route121_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route121_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE122_ME2",
+      "name": "Route122_ME2_Layout",
+      "width": 40,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_LilycoveXLS",
+      "border_filepath": "data/layouts/Route122_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route122_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE123_ME2",
+      "name": "Route123_ME2_Layout",
+      "width": 140,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_LilycoveXLS",
+      "border_filepath": "data/layouts/Route123_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route123_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE124_ME2",
+      "name": "Route124_ME2_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route124_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route124_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE125_ME2",
+      "name": "Route125_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route125_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route125_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE126_ME2",
+      "name": "Route126_ME2_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route126_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route126_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE127_ME2",
+      "name": "Route127_ME2_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route127_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route127_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE128_ME2",
+      "name": "Route128_ME2_Layout",
+      "width": 120,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route128_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route128_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE129_ME2",
+      "name": "Route129_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_MossdeepXLS",
+      "border_filepath": "data/layouts/Route129_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route129_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE130_ME2",
+      "name": "Route130_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route130_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route130_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE131_ME2",
+      "name": "Route131_ME2_Layout",
+      "width": 60,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route131_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route131_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE132_ME2",
+      "name": "Route132_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route132_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route132_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE133_ME2",
+      "name": "Route133_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route133_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route133_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE134_ME2",
+      "name": "Route134_ME2_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralXLS",
+      "secondary_tileset": "gTileset_PacifidlogXLS",
+      "border_filepath": "data/layouts/Route134_ME2/border.bin",
+      "blockdata_filepath": "data/layouts/Route134_ME2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE101_FINAL",
+      "name": "Route101_Final_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/Route101_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route101_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE102_FINAL",
+      "name": "Route102_Final_Layout",
+      "width": 50,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/Route102_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route102_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE103_FINAL",
+      "name": "Route103_Final_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PetalburgFinal",
+      "border_filepath": "data/layouts/Route103_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route103_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE104_FINAL",
+      "name": "Route104_Final_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_RustboroFinal",
+      "border_filepath": "data/layouts/Route104_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route104_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE105_FINAL",
+      "name": "Route105_Final_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_DewfordFinal",
+      "border_filepath": "data/layouts/Route105_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route105_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE106_FINAL",
+      "name": "Route106_Final_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_DewfordFinal",
+      "border_filepath": "data/layouts/Route106_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route106_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE107_FINAL",
+      "name": "Route107_Final_Layout",
+      "width": 60,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_DewfordFinal",
+      "border_filepath": "data/layouts/Route107_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route107_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE108_FINAL",
+      "name": "Route108_Final_Layout",
+      "width": 60,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_SlateportFinal",
+      "border_filepath": "data/layouts/Route108_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route108_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE109_FINAL",
+      "name": "Route109_Final_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_SlateportFinal",
+      "border_filepath": "data/layouts/Route109_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route109_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_FINAL",
+      "name": "Route110_Final_Layout",
+      "width": 40,
+      "height": 100,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MauvilleFinal",
+      "border_filepath": "data/layouts/Route110_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route110_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE111_FINAL",
+      "name": "Route111_Final_Layout",
+      "width": 40,
+      "height": 140,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MauvilleFinal",
+      "border_filepath": "data/layouts/Route111_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route111_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE112_FINAL",
+      "name": "Route112_Final_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_LavaridgeFinal",
+      "border_filepath": "data/layouts/Route112_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route112_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE113_FINAL",
+      "name": "Route113_Final_Layout",
+      "width": 100,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_FallarborFinal",
+      "border_filepath": "data/layouts/Route113_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route113_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE114_FINAL",
+      "name": "Route114_Final_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_FallarborFinal",
+      "border_filepath": "data/layouts/Route114_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route114_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE115_FINAL",
+      "name": "Route115_Final_Layout",
+      "width": 40,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_FallarborFinal",
+      "border_filepath": "data/layouts/Route115_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route115_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE116_FINAL",
+      "name": "Route116_Final_Layout",
+      "width": 100,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_RustboroFinal",
+      "border_filepath": "data/layouts/Route116_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route116_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE117_FINAL",
+      "name": "Route117_Final_Layout",
+      "width": 60,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MauvilleFinal",
+      "border_filepath": "data/layouts/Route117_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route117_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE118_FINAL",
+      "name": "Route118_Final_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MauvilleFinal",
+      "border_filepath": "data/layouts/Route118_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route118_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE119_FINAL",
+      "name": "Route119_Final_Layout",
+      "width": 40,
+      "height": 140,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_FortreeFinal",
+      "border_filepath": "data/layouts/Route119_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route119_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE120_FINAL",
+      "name": "Route120_Final_Layout",
+      "width": 40,
+      "height": 100,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_FortreeFinal",
+      "border_filepath": "data/layouts/Route120_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route120_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE121_FINAL",
+      "name": "Route121_Final_Layout",
+      "width": 80,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_LilycoveFinal",
+      "border_filepath": "data/layouts/Route121_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route121_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE122_FINAL",
+      "name": "Route122_Final_Layout",
+      "width": 40,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_LilycoveFinal",
+      "border_filepath": "data/layouts/Route122_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route122_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE123_FINAL",
+      "name": "Route123_Final_Layout",
+      "width": 140,
+      "height": 20,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_LilycoveFinal",
+      "border_filepath": "data/layouts/Route123_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route123_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE124_FINAL",
+      "name": "Route124_Final_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MossdeepFinal",
+      "border_filepath": "data/layouts/Route124_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route124_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE125_FINAL",
+      "name": "Route125_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MossdeepFinal",
+      "border_filepath": "data/layouts/Route125_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route125_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE126_FINAL",
+      "name": "Route126_Final_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MossdeepFinal",
+      "border_filepath": "data/layouts/Route126_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route126_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE127_FINAL",
+      "name": "Route127_Final_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MossdeepFinal",
+      "border_filepath": "data/layouts/Route127_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route127_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE128_FINAL",
+      "name": "Route128_Final_Layout",
+      "width": 120,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MossdeepFinal",
+      "border_filepath": "data/layouts/Route128_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route128_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE129_FINAL",
+      "name": "Route129_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_MossdeepFinal",
+      "border_filepath": "data/layouts/Route129_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route129_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE130_FINAL",
+      "name": "Route130_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PacifidlogFinal",
+      "border_filepath": "data/layouts/Route130_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route130_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE131_FINAL",
+      "name": "Route131_Final_Layout",
+      "width": 60,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PacifidlogFinal",
+      "border_filepath": "data/layouts/Route131_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route131_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE132_FINAL",
+      "name": "Route132_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PacifidlogFinal",
+      "border_filepath": "data/layouts/Route132_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route132_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE133_FINAL",
+      "name": "Route133_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PacifidlogFinal",
+      "border_filepath": "data/layouts/Route133_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route133_Final/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE134_FINAL",
+      "name": "Route134_Final_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_GeneralFinal",
+      "secondary_tileset": "gTileset_PacifidlogFinal",
+      "border_filepath": "data/layouts/Route134_Final/border.bin",
+      "blockdata_filepath": "data/layouts/Route134_Final/map.bin"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE119_ME2",
+  "name": "Route119_ME2",
+  "layout": "LAYOUT_ROUTE119_ME2",
+  "music": "MUS_ROUTE119",
+  "region_map_section": "MAPSEC_ROUTE_119",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE118_ME2",
+      "offset": -40,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_FORTREE_CITY_ME2",
+      "offset": 0,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

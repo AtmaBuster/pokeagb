@@ -4,7 +4,7 @@ Route111_MapScripts:: @ 814FF91
 	.byte 0
 
 Route111_MapScript1_14FF9C:: @ 814FF9C
-	call_if_unset FLAG_REGI_DOORS_OPENED, Route111_EventScript_14FFA6
+	//call_if_unset FLAG_REGI_DOORS_OPENED, Route111_EventScript_14FFA6
 	end
 
 Route111_EventScript_14FFA6:: @ 814FFA6
@@ -311,12 +311,12 @@ Route111_EventScript_1501F3:: @ 81501F3
 	end
 
 Route111_EventScript_150348:: @ 8150348
-	opendoor 13, 113
+	opendoor 18, 113
 	waitdooranim
 	return
 
 Route111_EventScript_15034F:: @ 815034F
-	closedoor 13, 113
+	closedoor 18, 113
 	waitdooranim
 	return
 

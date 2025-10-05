@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE134_ME2",
+  "name": "Route134_ME2",
+  "layout": "LAYOUT_ROUTE134_ME2",
+  "music": "MUS_ROUTE119",
+  "region_map_section": "MAPSEC_ROUTE_134",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_6",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_SLATEPORT_CITY_ME2",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE133_ME2",
+      "offset": 0,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

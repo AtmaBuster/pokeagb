@@ -886,6 +886,15 @@ u16 GetWarpDestinationMusic(void)
         if (gSaveBlock1.location.mapGroup == MAP_GROUP(MAP_MAUVILLE_CITY)
          && gSaveBlock1.location.mapNum == MAP_NUM(MAP_MAUVILLE_CITY))
             return MUS_ROUTE110;
+	else if (gSaveBlock1.location.mapGroup == MAP_GROUP(MAP_MAUVILLE_CITY_XLS)
+         && gSaveBlock1.location.mapNum == MAP_NUM(MAP_MAUVILLE_CITY_XLS))
+            return MUS_ROUTE110;
+	else if (gSaveBlock1.location.mapGroup == MAP_GROUP(MAP_MAUVILLE_CITY_ME2)
+         && gSaveBlock1.location.mapNum == MAP_NUM(MAP_MAUVILLE_CITY_ME2))
+            return MUS_ROUTE110;
+	else if (gSaveBlock1.location.mapGroup == MAP_GROUP(MAP_MAUVILLE_CITY_FINAL)
+         && gSaveBlock1.location.mapNum == MAP_NUM(MAP_MAUVILLE_CITY_FINAL))
+            return MUS_ROUTE110;
         else
             return MUS_ROUTE119;
     }

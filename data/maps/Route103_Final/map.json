@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE103_FINAL",
+  "name": "Route103_Final",
+  "layout": "LAYOUT_ROUTE103_FINAL",
+  "music": "MUS_ROUTE101",
+  "region_map_section": "MAPSEC_ROUTE_103",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_OLDALE_TOWN_FINAL",
+      "offset": 0,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_ROUTE110_FINAL",
+      "offset": -60,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

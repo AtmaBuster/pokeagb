@@ -128,6 +128,8 @@ DewfordTown_EventScript_SailToPetalburg:: @ 814E151
 	applymovement 4, DewfordTown_Movement_SailToPetalburg
 	applymovement LOCALID_PLAYER, DewfordTown_Movement_SailToPetalburg
 	waitmovement 0
+	applymovement LOCALID_PLAYER, DewfordTown_Movement_GenericMoveUp
+	waitmovement 0
 	showobjectat LOCALID_PLAYER, MAP_ROUTE104
 	call Common_EventScript_StopBrineysBoatMusic
 	applymovement LOCALID_PLAYER, DewfordTown_Movement_ExitBoatPetalburg
@@ -386,6 +388,7 @@ DewfordTown_Movement_SailToPetalburg:: @ 814E293
 	walk_up
 	walk_up
 	walk_up
+DewfordTown_Movement_GenericMoveUp:
 	walk_up
 	step_end
 
@@ -569,7 +572,6 @@ DewfordTown_Movement_PlayerBoardBoat:: @ 814E402
 	step_end
 
 DewfordTown_Movement_ExitBoatPetalburg:: @ 814E405
-	walk_up
 	walk_up
 	walk_up
 	step_end

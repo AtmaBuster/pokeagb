@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE120_FINAL",
+  "name": "Route120_Final",
+  "layout": "LAYOUT_ROUTE120_FINAL",
+  "music": "MUS_ROUTE120",
+  "region_map_section": "MAPSEC_ROUTE_120",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_FORTREE_CITY_FINAL",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE121_FINAL",
+      "offset": 80,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

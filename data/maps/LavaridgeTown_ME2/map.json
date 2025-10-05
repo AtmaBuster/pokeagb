@@ -1,0 +1,23 @@
+{
+  "id": "MAP_LAVARIDGE_TOWN_ME2",
+  "name": "LavaridgeTown_ME2",
+  "layout": "LAYOUT_LAVARIDGE_TOWN_ME2",
+  "music": "MUS_OLDALE",
+  "region_map_section": "MAPSEC_LAVARIDGE_TOWN",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE112_ME2",
+      "offset": -40,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

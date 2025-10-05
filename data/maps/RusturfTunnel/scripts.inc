@@ -15,8 +15,8 @@ RusturfTunnel_MapScript1_15C762:: @ 815C762
 	end
 
 RusturfTunnel_EventScript_15C773:: @ 815C773
-	setobjectxyperm 7, 13, 4
-	setobjectxyperm 6, 13, 5
+	setobjectxyperm 7, 14, 8
+	setobjectxyperm 6, 14, 9
 	return
 
 RusturfTunnel_EventScript_15C782:: @ 815C782
@@ -159,13 +159,8 @@ RusturfTunnel_Movement_15C945:: @ 815C945
 	walk_right
 	walk_right
 	walk_right
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
+	walk_up
+	walk_right
 	step_end
 
 RusturfTunnel_Movement_15C951:: @ 815C951
@@ -173,10 +168,16 @@ RusturfTunnel_Movement_15C951:: @ 815C951
 	walk_right
 	walk_right
 	walk_right
+	walk_up
+	walk_right
+	walk_right
+	walk_right
 	walk_down
 	walk_down
 	walk_down
 	walk_down
+	walk_down
+	walk_left
 	walk_down
 	walk_down
 	walk_down
@@ -222,13 +223,8 @@ RusturfTunnel_Movement_15C973:: @ 815C973
 	walk_right
 	walk_right
 	walk_right
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
+	walk_up
+	walk_right
 	step_end
 
 RusturfTunnel_Movement_15C980:: @ 815C980
@@ -237,10 +233,16 @@ RusturfTunnel_Movement_15C980:: @ 815C980
 	walk_right
 	walk_right
 	walk_right
+	walk_up
+	walk_right
+	walk_right
+	walk_right
 	walk_down
 	walk_down
 	walk_down
 	walk_down
+	walk_down
+	walk_left
 	walk_down
 	walk_down
 	walk_down
@@ -368,6 +370,9 @@ RusturfTunnel_Movement_15CAA2:: @ 815CAA2
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
@@ -377,6 +382,10 @@ RusturfTunnel_Movement_15CAAC:: @ 815CAAC
 	walk_right
 	walk_right
 	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
 	walk_right
 	walk_right
 	walk_right
@@ -389,8 +398,9 @@ RusturfTunnel_Movement_15CAB4:: @ 815CAB4
 	walk_left
 	walk_left
 	walk_left
-	walk_left
-	walk_left
+	walk_up
+	walk_up
+	walk_up
 	walk_left
 	walk_left
 	walk_left
@@ -408,6 +418,10 @@ RusturfTunnel_Movement_15CAC3:: @ 815CAC3
 	walk_left
 	walk_left
 	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
 	walk_left
 	walk_left
 	walk_left

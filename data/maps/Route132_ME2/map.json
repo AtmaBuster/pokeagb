@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE132_ME2",
+  "name": "Route132_ME2",
+  "layout": "LAYOUT_ROUTE132_ME2",
+  "music": "MUS_ROUTE119",
+  "region_map_section": "MAPSEC_ROUTE_132",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_6",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_PACIFIDLOG_TOWN_ME2",
+      "offset": 0,
+      "direction": "right"
+    },
+    {
+      "map": "MAP_ROUTE133_ME2",
+      "offset": 0,
+      "direction": "left"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

@@ -38,6 +38,7 @@ static void sub_80734A0(u16);
 static void sub_8073514(u16);
 static void sub_8073540(u16);
 static void sub_80735B4(u16);
+static void sub_PacifidlogXLS(u16);
 static void sub_80735E4(u16);
 static void sub_80738A8(u16);
 static void sub_8073600(u16);
@@ -52,6 +53,7 @@ static void sub_8073644(u8);
 static void sub_8073808(u16);
 static void sub_8073830(u16, u8);
 static void sub_807368C(u8);
+static void sub_PacifidlogXLSLogs(u8);
 static void sub_80736DC(u8);
 static void sub_80736B4(u8);
 static void sub_8073868(u16);
@@ -166,6 +168,18 @@ static const u8 *const gTilesetAnims_Pacifidlog0[] =
     gTilesetAnims_Pacifidlog0_Frame1,
     gTilesetAnims_Pacifidlog0_Frame2,
     gTilesetAnims_Pacifidlog0_Frame1,
+};
+
+static const u8 gTilesetAnims_PacifidlogXLS0_Frame0[] = INCBIN_U8("data/tilesets/secondary/pacifidlog_xls/anim/0/0.4bpp");
+static const u8 gTilesetAnims_PacifidlogXLS0_Frame1[] = INCBIN_U8("data/tilesets/secondary/pacifidlog_xls/anim/0/1.4bpp");
+static const u8 gTilesetAnims_PacifidlogXLS0_Frame2[] = INCBIN_U8("data/tilesets/secondary/pacifidlog_xls/anim/0/2.4bpp");
+
+static const u8 *const gTilesetAnims_PacifidlogXLS0[] =
+{
+    gTilesetAnims_PacifidlogXLS0_Frame0,
+    gTilesetAnims_PacifidlogXLS0_Frame1,
+    gTilesetAnims_PacifidlogXLS0_Frame2,
+    gTilesetAnims_PacifidlogXLS0_Frame1,
 };
 
 static const u8 gTilesetAnims_Underwater0_Frame0[] = INCBIN_U8("data/tilesets/secondary/underwater/anim/0.4bpp");
@@ -717,6 +731,13 @@ void TilesetCB_Pacifidlog(void)
     gTileset2AnimCallback = sub_80735B4;
 }
 
+void TilesetCB_PacifidlogXLS(void)
+{
+    gTileset2AnimFrame = gTileset1AnimFrame;
+    gTileset2AnimLength = gTileset1AnimLength;
+    gTileset2AnimCallback = sub_PacifidlogXLS;
+}
+
 void TilesetCB_Sootopolis(void)
 {
     gTileset2AnimFrame = 0;
@@ -847,6 +868,14 @@ static void sub_80735B4(u16 a1)
     if (v1 == 1) sub_80736DC(a1 / 0x10);
 }
 
+static void sub_PacifidlogXLS(u16 a1)
+{
+    int v1;
+    v1 = a1 % 0x10;
+    if (v1 == 0) sub_PacifidlogXLSLogs(a1 / 0x10);
+    if (v1 == 1) sub_80736DC(a1 / 0x10);
+}
+
 static void sub_80735E4(u16 a1)
 {
     int v1;
@@ -882,6 +911,13 @@ static void sub_807368C(u8 a1)
     int v1;
     v1 = a1 % 4;
     QueueTilesetAnimDma(gTilesetAnims_Pacifidlog0[v1], BG_TILE_ADDR(244), 0x400);
+}
+
+static void sub_PacifidlogXLSLogs(u8 a1)
+{
+    int v1;
+    v1 = a1 % 4;
+    QueueTilesetAnimDma(gTilesetAnims_PacifidlogXLS0[v1], BG_TILE_ADDR(244), 0x400);
 }
 
 static void sub_80736B4(u8 a1)

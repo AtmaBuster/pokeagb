@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE106_FINAL",
+  "name": "Route106_Final",
+  "layout": "LAYOUT_ROUTE106_FINAL",
+  "music": "MUS_ROUTE104",
+  "region_map_section": "MAPSEC_ROUTE_106",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE105_FINAL",
+      "offset": 0,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_DEWFORD_TOWN_FINAL",
+      "offset": 60,
+      "direction": "down"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

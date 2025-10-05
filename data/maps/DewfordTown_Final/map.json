@@ -1,0 +1,28 @@
+{
+  "id": "MAP_DEWFORD_TOWN_FINAL",
+  "name": "DewfordTown_Final",
+  "layout": "LAYOUT_DEWFORD_TOWN_FINAL",
+  "music": "MUS_DEWFORD",
+  "region_map_section": "MAPSEC_DEWFORD_TOWN",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE106_FINAL",
+      "offset": -60,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_ROUTE107_FINAL",
+      "offset": 0,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

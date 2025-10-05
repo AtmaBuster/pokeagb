@@ -1810,3 +1810,333 @@ Text_1C6C62: @ 81C6C62
 
 	.include "data/maps/Route123_XLS/scripts.inc"
 	.include "data/maps/Route123_XLS/text.inc"
+
+	.include "data/maps/Route124_XLS/scripts.inc"
+	.include "data/maps/Route124_XLS/text.inc"
+
+	.include "data/maps/Route125_XLS/scripts.inc"
+	.include "data/maps/Route125_XLS/text.inc"
+
+	.include "data/maps/Route126_XLS/scripts.inc"
+	.include "data/maps/Route126_XLS/text.inc"
+
+	.include "data/maps/Route127_XLS/scripts.inc"
+	.include "data/maps/Route127_XLS/text.inc"
+
+	.include "data/maps/Route128_XLS/scripts.inc"
+	.include "data/maps/Route128_XLS/text.inc"
+
+	.include "data/maps/Route129_XLS/scripts.inc"
+	.include "data/maps/Route129_XLS/text.inc"
+
+	.include "data/maps/Route131_XLS/scripts.inc"
+	.include "data/maps/Route131_XLS/text.inc"
+
+	.include "data/maps/Route132_XLS/scripts.inc"
+	.include "data/maps/Route132_XLS/text.inc"
+
+	.include "data/maps/Route133_XLS/scripts.inc"
+	.include "data/maps/Route133_XLS/text.inc"
+
+	.include "data/maps/Route134_XLS/scripts.inc"
+	.include "data/maps/Route134_XLS/text.inc"
+
+	.include "data/maps/PetalburgCity_Final/scripts.inc"
+	.include "data/maps/PetalburgCity_Final/text.inc"
+
+	.include "data/maps/PetalburgCity_ME2/scripts.inc"
+	.include "data/maps/PetalburgCity_ME2/text.inc"
+
+	.include "data/maps/SlateportCity_ME2/scripts.inc"
+	.include "data/maps/SlateportCity_ME2/text.inc"
+
+	.include "data/maps/SlateportCity_Final/scripts.inc"
+	.include "data/maps/SlateportCity_Final/text.inc"
+
+	.include "data/maps/MauvilleCity_Final/scripts.inc"
+	.include "data/maps/MauvilleCity_Final/text.inc"
+
+	.include "data/maps/MauvilleCity_ME2/scripts.inc"
+	.include "data/maps/MauvilleCity_ME2/text.inc"
+
+	.include "data/maps/RustboroCity_Final/scripts.inc"
+	.include "data/maps/RustboroCity_Final/text.inc"
+
+	.include "data/maps/RustboroCity_ME2/scripts.inc"
+	.include "data/maps/RustboroCity_ME2/text.inc"
+
+	.include "data/maps/FortreeCity_ME2/scripts.inc"
+	.include "data/maps/FortreeCity_ME2/text.inc"
+
+	.include "data/maps/FortreeCity_Final/scripts.inc"
+	.include "data/maps/FortreeCity_Final/text.inc"
+
+	.include "data/maps/LilycoveCity_ME2/scripts.inc"
+	.include "data/maps/LilycoveCity_ME2/text.inc"
+
+	.include "data/maps/LilycoveCity_Final/scripts.inc"
+	.include "data/maps/LilycoveCity_Final/text.inc"
+
+	.include "data/maps/MossdeepCity_ME2/scripts.inc"
+	.include "data/maps/MossdeepCity_ME2/text.inc"
+
+	.include "data/maps/MossdeepCity_Final/scripts.inc"
+	.include "data/maps/MossdeepCity_Final/text.inc"
+
+	.include "data/maps/SootopolisCity_ME2/scripts.inc"
+	.include "data/maps/SootopolisCity_ME2/text.inc"
+
+	.include "data/maps/SootopolisCity_Final/scripts.inc"
+	.include "data/maps/SootopolisCity_Final/text.inc"
+
+	.include "data/maps/EverGrandeCity_ME2/scripts.inc"
+	.include "data/maps/EverGrandeCity_ME2/text.inc"
+
+	.include "data/maps/EverGrandeCity_Final/scripts.inc"
+	.include "data/maps/EverGrandeCity_Final/text.inc"
+
+	.include "data/maps/LittlerootTown_ME2/scripts.inc"
+	.include "data/maps/LittlerootTown_ME2/text.inc"
+
+	.include "data/maps/LittlerootTown_Final/scripts.inc"
+	.include "data/maps/LittlerootTown_Final/text.inc"
+
+	.include "data/maps/OldaleTown_ME2/scripts.inc"
+	.include "data/maps/OldaleTown_ME2/text.inc"
+
+	.include "data/maps/OldaleTown_Final/scripts.inc"
+	.include "data/maps/OldaleTown_Final/text.inc"
+
+	.include "data/maps/DewfordTown_ME2/scripts.inc"
+	.include "data/maps/DewfordTown_ME2/text.inc"
+
+	.include "data/maps/DewfordTown_Final/scripts.inc"
+	.include "data/maps/DewfordTown_Final/text.inc"
+
+	.include "data/maps/LavaridgeTown_ME2/scripts.inc"
+	.include "data/maps/LavaridgeTown_ME2/text.inc"
+
+	.include "data/maps/LavaridgeTown_Final/scripts.inc"
+	.include "data/maps/LavaridgeTown_Final/text.inc"
+
+	.include "data/maps/FallarborTown_Final/scripts.inc"
+	.include "data/maps/FallarborTown_Final/text.inc"
+
+	.include "data/maps/FallarborTown_ME2/scripts.inc"
+	.include "data/maps/FallarborTown_ME2/text.inc"
+
+	.include "data/maps/VerdanturfTown_Final/scripts.inc"
+	.include "data/maps/VerdanturfTown_Final/text.inc"
+
+	.include "data/maps/VerdanturfTown_ME2/scripts.inc"
+	.include "data/maps/VerdanturfTown_ME2/text.inc"
+
+	.include "data/maps/PacifidlogTown_ME2/scripts.inc"
+	.include "data/maps/PacifidlogTown_ME2/text.inc"
+
+	.include "data/maps/PacifidlogTown_Final/scripts.inc"
+	.include "data/maps/PacifidlogTown_Final/text.inc"
+
+	.include "data/maps/Route101_ME2/scripts.inc"
+	.include "data/maps/Route101_ME2/text.inc"
+
+	.include "data/maps/Route102_ME2/scripts.inc"
+	.include "data/maps/Route102_ME2/text.inc"
+
+	.include "data/maps/Route103_ME2/scripts.inc"
+	.include "data/maps/Route103_ME2/text.inc"
+
+	.include "data/maps/Route104_ME2/scripts.inc"
+	.include "data/maps/Route104_ME2/text.inc"
+
+	.include "data/maps/Route105_ME2/scripts.inc"
+	.include "data/maps/Route105_ME2/text.inc"
+
+	.include "data/maps/Route106_ME2/scripts.inc"
+	.include "data/maps/Route106_ME2/text.inc"
+
+	.include "data/maps/Route107_ME2/scripts.inc"
+	.include "data/maps/Route107_ME2/text.inc"
+
+	.include "data/maps/Route108_ME2/scripts.inc"
+	.include "data/maps/Route108_ME2/text.inc"
+
+	.include "data/maps/Route109_ME2/scripts.inc"
+	.include "data/maps/Route109_ME2/text.inc"
+
+	.include "data/maps/Route110_ME2/scripts.inc"
+	.include "data/maps/Route110_ME2/text.inc"
+
+	.include "data/maps/Route111_ME2/scripts.inc"
+	.include "data/maps/Route111_ME2/text.inc"
+
+	.include "data/maps/Route112_ME2/scripts.inc"
+	.include "data/maps/Route112_ME2/text.inc"
+
+	.include "data/maps/Route113_ME2/scripts.inc"
+	.include "data/maps/Route113_ME2/text.inc"
+
+	.include "data/maps/Route114_ME2/scripts.inc"
+	.include "data/maps/Route114_ME2/text.inc"
+
+	.include "data/maps/Route115_ME2/scripts.inc"
+	.include "data/maps/Route115_ME2/text.inc"
+
+	.include "data/maps/Route116_ME2/scripts.inc"
+	.include "data/maps/Route116_ME2/text.inc"
+
+	.include "data/maps/Route117_ME2/scripts.inc"
+	.include "data/maps/Route117_ME2/text.inc"
+
+	.include "data/maps/Route118_ME2/scripts.inc"
+	.include "data/maps/Route118_ME2/text.inc"
+
+	.include "data/maps/Route119_ME2/scripts.inc"
+	.include "data/maps/Route119_ME2/text.inc"
+
+	.include "data/maps/Route120_ME2/scripts.inc"
+	.include "data/maps/Route120_ME2/text.inc"
+
+	.include "data/maps/Route121_ME2/scripts.inc"
+	.include "data/maps/Route121_ME2/text.inc"
+
+	.include "data/maps/Route122_ME2/scripts.inc"
+	.include "data/maps/Route122_ME2/text.inc"
+
+	.include "data/maps/Route123_ME2/scripts.inc"
+	.include "data/maps/Route123_ME2/text.inc"
+
+	.include "data/maps/Route124_ME2/scripts.inc"
+	.include "data/maps/Route124_ME2/text.inc"
+
+	.include "data/maps/Route125_ME2/scripts.inc"
+	.include "data/maps/Route125_ME2/text.inc"
+
+	.include "data/maps/Route126_ME2/scripts.inc"
+	.include "data/maps/Route126_ME2/text.inc"
+
+	.include "data/maps/Route127_ME2/scripts.inc"
+	.include "data/maps/Route127_ME2/text.inc"
+
+	.include "data/maps/Route128_ME2/scripts.inc"
+	.include "data/maps/Route128_ME2/text.inc"
+
+	.include "data/maps/Route129_ME2/scripts.inc"
+	.include "data/maps/Route129_ME2/text.inc"
+
+	.include "data/maps/Route130_ME2/scripts.inc"
+	.include "data/maps/Route130_ME2/text.inc"
+
+	.include "data/maps/Route131_ME2/scripts.inc"
+	.include "data/maps/Route131_ME2/text.inc"
+
+	.include "data/maps/Route132_ME2/scripts.inc"
+	.include "data/maps/Route132_ME2/text.inc"
+
+	.include "data/maps/Route133_ME2/scripts.inc"
+	.include "data/maps/Route133_ME2/text.inc"
+
+	.include "data/maps/Route134_ME2/scripts.inc"
+	.include "data/maps/Route134_ME2/text.inc"
+
+	.include "data/maps/Route101_Final/scripts.inc"
+	.include "data/maps/Route101_Final/text.inc"
+
+	.include "data/maps/Route102_Final/scripts.inc"
+	.include "data/maps/Route102_Final/text.inc"
+
+	.include "data/maps/Route103_Final/scripts.inc"
+	.include "data/maps/Route103_Final/text.inc"
+
+	.include "data/maps/Route104_Final/scripts.inc"
+	.include "data/maps/Route104_Final/text.inc"
+
+	.include "data/maps/Route105_Final/scripts.inc"
+	.include "data/maps/Route105_Final/text.inc"
+
+	.include "data/maps/Route106_Final/scripts.inc"
+	.include "data/maps/Route106_Final/text.inc"
+
+	.include "data/maps/Route107_Final/scripts.inc"
+	.include "data/maps/Route107_Final/text.inc"
+
+	.include "data/maps/Route108_Final/scripts.inc"
+	.include "data/maps/Route108_Final/text.inc"
+
+	.include "data/maps/Route109_Final/scripts.inc"
+	.include "data/maps/Route109_Final/text.inc"
+
+	.include "data/maps/Route110_Final/scripts.inc"
+	.include "data/maps/Route110_Final/text.inc"
+
+	.include "data/maps/Route111_Final/scripts.inc"
+	.include "data/maps/Route111_Final/text.inc"
+
+	.include "data/maps/Route112_Final/scripts.inc"
+	.include "data/maps/Route112_Final/text.inc"
+
+	.include "data/maps/Route113_Final/scripts.inc"
+	.include "data/maps/Route113_Final/text.inc"
+
+	.include "data/maps/Route114_Final/scripts.inc"
+	.include "data/maps/Route114_Final/text.inc"
+
+	.include "data/maps/Route115_Final/scripts.inc"
+	.include "data/maps/Route115_Final/text.inc"
+
+	.include "data/maps/Route116_Final/scripts.inc"
+	.include "data/maps/Route116_Final/text.inc"
+
+	.include "data/maps/Route117_Final/scripts.inc"
+	.include "data/maps/Route117_Final/text.inc"
+
+	.include "data/maps/Route118_Final/scripts.inc"
+	.include "data/maps/Route118_Final/text.inc"
+
+	.include "data/maps/Route119_Final/scripts.inc"
+	.include "data/maps/Route119_Final/text.inc"
+
+	.include "data/maps/Route120_Final/scripts.inc"
+	.include "data/maps/Route120_Final/text.inc"
+
+	.include "data/maps/Route121_Final/scripts.inc"
+	.include "data/maps/Route121_Final/text.inc"
+
+	.include "data/maps/Route122_Final/scripts.inc"
+	.include "data/maps/Route122_Final/text.inc"
+
+	.include "data/maps/Route123_Final/scripts.inc"
+	.include "data/maps/Route123_Final/text.inc"
+
+	.include "data/maps/Route124_Final/scripts.inc"
+	.include "data/maps/Route124_Final/text.inc"
+
+	.include "data/maps/Route125_Final/scripts.inc"
+	.include "data/maps/Route125_Final/text.inc"
+
+	.include "data/maps/Route126_Final/scripts.inc"
+	.include "data/maps/Route126_Final/text.inc"
+
+	.include "data/maps/Route127_Final/scripts.inc"
+	.include "data/maps/Route127_Final/text.inc"
+
+	.include "data/maps/Route128_Final/scripts.inc"
+	.include "data/maps/Route128_Final/text.inc"
+
+	.include "data/maps/Route129_Final/scripts.inc"
+	.include "data/maps/Route129_Final/text.inc"
+
+	.include "data/maps/Route130_Final/scripts.inc"
+	.include "data/maps/Route130_Final/text.inc"
+
+	.include "data/maps/Route131_Final/scripts.inc"
+	.include "data/maps/Route131_Final/text.inc"
+
+	.include "data/maps/Route132_Final/scripts.inc"
+	.include "data/maps/Route132_Final/text.inc"
+
+	.include "data/maps/Route133_Final/scripts.inc"
+	.include "data/maps/Route133_Final/text.inc"
+
+	.include "data/maps/Route134_Final/scripts.inc"
+	.include "data/maps/Route134_Final/text.inc"

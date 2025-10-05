@@ -1,0 +1,33 @@
+{
+  "id": "MAP_ROUTE111_FINAL",
+  "name": "Route111_Final",
+  "layout": "LAYOUT_ROUTE111_FINAL",
+  "music": "MUS_ROUTE110",
+  "region_map_section": "MAPSEC_ROUTE_111",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE113_FINAL",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE112_FINAL",
+      "offset": 20,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_MAUVILLE_CITY_FINAL",
+      "offset": 0,
+      "direction": "down"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

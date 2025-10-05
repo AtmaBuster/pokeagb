@@ -725,7 +725,7 @@ gTileset_MauvilleXLS::
 	.4byte gTilesetPalettes_MauvilleXLS
 	.4byte gMetatiles_MauvilleXLS
 	.4byte gMetatileAttributes_MauvilleXLS
-	.4byte NULL @ animation callback
+	.4byte TilesetCB_Mauville @ animation callback
 
 	.align 2
 gTileset_FallarborXLS::
@@ -736,7 +736,7 @@ gTileset_FallarborXLS::
 	.4byte gTilesetPalettes_FallarborXLS
 	.4byte gMetatiles_FallarborXLS
 	.4byte gMetatileAttributes_FallarborXLS
-	.4byte NULL @ animation callback
+	.4byte TilesetCB_Fallarbor @ animation callback
 
 	.align 2
 gTileset_LavaridgeXLS::
@@ -747,7 +747,7 @@ gTileset_LavaridgeXLS::
 	.4byte gTilesetPalettes_LavaridgeXLS
 	.4byte gMetatiles_LavaridgeXLS
 	.4byte gMetatileAttributes_LavaridgeXLS
-	.4byte NULL @ animation callback
+	.4byte TilesetCB_Lavaridge @ animation callback
 
 	.align 2
 gTileset_LilycoveXLS::
@@ -758,4 +758,268 @@ gTileset_LilycoveXLS::
 	.4byte gTilesetPalettes_LilycoveXLS
 	.4byte gMetatiles_LilycoveXLS
 	.4byte gMetatileAttributes_LilycoveXLS
+	.4byte TilesetCB_Lilycove @ animation callback
+
+	.align 2
+gTileset_FortreeXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_FortreeXLS
+	.4byte gTilesetPalettes_FortreeXLS
+	.4byte gMetatiles_FortreeXLS
+	.4byte gMetatileAttributes_FortreeXLS
+	.4byte TilesetCB_Fortree @ animation callback
+
+	.align 2
+gTileset_DewfordXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_DewfordXLS
+	.4byte gTilesetPalettes_DewfordXLS
+	.4byte gMetatiles_DewfordXLS
+	.4byte gMetatileAttributes_DewfordXLS
+	.4byte TilesetCB_Dewford @ animation callback
+
+	.align 2
+gTileset_SlateportXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_SlateportXLS
+	.4byte gTilesetPalettes_SlateportXLS
+	.4byte gMetatiles_SlateportXLS
+	.4byte gMetatileAttributes_SlateportXLS
+	.4byte TilesetCB_Slateport @ animation callback
+
+	.align 2
+gTileset_PetalburgXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_PetalburgXLS
+	.4byte gTilesetPalettes_PetalburgXLS
+	.4byte gMetatiles_PetalburgXLS
+	.4byte gMetatileAttributes_PetalburgXLS
+	.4byte TilesetCB_Petalburg @ animation callback
+
+	.align 2
+gTileset_MossdeepXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_MossdeepXLS
+	.4byte gTilesetPalettes_MossdeepXLS
+	.4byte gMetatiles_MossdeepXLS
+	.4byte gMetatileAttributes_MossdeepXLS
+	.4byte TilesetCB_Mossdeep @ animation callback
+
+	.align 2
+gTileset_EverGrandeXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_EverGrandeXLS
+	.4byte gTilesetPalettes_EverGrandeXLS
+	.4byte gMetatiles_EverGrandeXLS
+	.4byte gMetatileAttributes_EverGrandeXLS
+	.4byte TilesetCB_EverGrande @ animation callback
+
+	.align 2
+gTileset_PacifidlogXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_PacifidlogXLS
+	.4byte gTilesetPalettes_PacifidlogXLS
+	.4byte gMetatiles_PacifidlogXLS
+	.4byte gMetatileAttributes_PacifidlogXLS
+	.4byte TilesetCB_PacifidlogXLS @ animation callback
+
+	.align 2
+gTileset_SootopolisXLS::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_SootopolisXLS
+	.4byte gTilesetPalettes_SootopolisXLS
+	.4byte gMetatiles_SootopolisXLS
+	.4byte gMetatileAttributes_SootopolisXLS
+	.4byte TilesetCB_Sootopolis @ animation callback
+
+	.align 2
+gTileset_PetalburgFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_PetalburgFinal
+	.4byte gTilesetPalettes_PetalburgFinal
+	.4byte gMetatiles_PetalburgFinal
+	.4byte gMetatileAttributes_PetalburgFinal
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_SlateportFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_SlateportFinal
+	.4byte gTilesetPalettes_SlateportFinal
+	.4byte gMetatiles_SlateportFinal
+	.4byte gMetatileAttributes_SlateportFinal
+	.4byte TilesetCB_Slateport @ animation callback
+
+	.align 2
+gTileset_GeneralFinal::
+	.byte TRUE @ is compressed
+	.byte FALSE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_GeneralFinal
+	.4byte gTilesetPalettes_GeneralFinal
+	.4byte gMetatiles_GeneralFinal
+	.4byte gMetatileAttributes_GeneralFinal
+	.4byte TilesetCB_General @ animation callback
+
+	.align 2
+gTileset_MauvilleFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_MauvilleFinal
+	.4byte gTilesetPalettes_MauvilleFinal
+	.4byte gMetatiles_MauvilleFinal
+	.4byte gMetatileAttributes_MauvilleFinal
+	.4byte TilesetCB_Mauville @ animation callback
+
+	.align 2
+gTileset_RustboroFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_RustboroFinal
+	.4byte gTilesetPalettes_RustboroFinal
+	.4byte gMetatiles_RustboroFinal
+	.4byte gMetatileAttributes_RustboroFinal
+	.4byte TilesetCB_Rustboro @ animation callback
+
+	.align 2
+gTileset_FortreeFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_FortreeFinal
+	.4byte gTilesetPalettes_FortreeFinal
+	.4byte gMetatiles_FortreeFinal
+	.4byte gMetatileAttributes_FortreeFinal
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_LilycoveFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_LilycoveFinal
+	.4byte gTilesetPalettes_LilycoveFinal
+	.4byte gMetatiles_LilycoveFinal
+	.4byte gMetatileAttributes_LilycoveFinal
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_MossdeepFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_MossdeepFinal
+	.4byte gTilesetPalettes_MossdeepFinal
+	.4byte gMetatiles_MossdeepFinal
+	.4byte gMetatileAttributes_MossdeepFinal
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_SootopolisFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_SootopolisFinal
+	.4byte gTilesetPalettes_SootopolisFinal
+	.4byte gMetatiles_SootopolisFinal
+	.4byte gMetatileAttributes_SootopolisFinal
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_EverGrandeFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_EverGrandeFinal
+	.4byte gTilesetPalettes_EverGrandeFinal
+	.4byte gMetatiles_EverGrandeFinal
+	.4byte gMetatileAttributes_EverGrandeFinal
+	.4byte TilesetCB_EverGrande @ animation callback
+
+	.align 2
+gTileset_DewfordFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_DewfordFinal
+	.4byte gTilesetPalettes_DewfordFinal
+	.4byte gMetatiles_DewfordFinal
+	.4byte gMetatileAttributes_DewfordFinal
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_LavaridgeFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_LavaridgeFinal
+	.4byte gTilesetPalettes_LavaridgeFinal
+	.4byte gMetatiles_LavaridgeFinal
+	.4byte gMetatileAttributes_LavaridgeFinal
+	.4byte TilesetCB_Lavaridge @ animation callback
+
+	.align 2
+gTileset_FallarborFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_FallarborFinal
+	.4byte gTilesetPalettes_FallarborFinal
+	.4byte gMetatiles_FallarborFinal
+	.4byte gMetatileAttributes_FallarborFinal
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_PacifidlogFinal::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_PacifidlogFinal
+	.4byte gTilesetPalettes_PacifidlogFinal
+	.4byte gMetatiles_PacifidlogFinal
+	.4byte gMetatileAttributes_PacifidlogFinal
+	.4byte TilesetCB_PacifidlogXLS @ animation callback
+
+	.align 2
+gTileset_RustboroME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_RustboroME2
+	.4byte gTilesetPalettes_RustboroME2
+	.4byte gMetatiles_RustboroME2
+	.4byte gMetatileAttributes_RustboroME2
+	.4byte TilesetCB_Rustboro @ animation callback
+
+	.align 2
+gTileset_MauvilleME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_MauvilleME2
+	.4byte gTilesetPalettes_MauvilleME2
+	.4byte gMetatiles_MauvilleME2
+	.4byte gMetatileAttributes_MauvilleME2
 	.4byte NULL @ animation callback

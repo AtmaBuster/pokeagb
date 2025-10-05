@@ -1,0 +1,28 @@
+{
+  "id": "MAP_ROUTE109_FINAL",
+  "name": "Route109_Final",
+  "layout": "LAYOUT_ROUTE109_FINAL",
+  "music": "MUS_ROUTE104",
+  "region_map_section": "MAPSEC_ROUTE_109",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE108_FINAL",
+      "offset": 40,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_SLATEPORT_CITY_FINAL",
+      "offset": 0,
+      "direction": "up"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

@@ -127,6 +127,8 @@ Route104_EventScript_14EFD5:: @ 814EFD5
 	applymovement LOCALID_PLAYER, Route104_Movement_14F162
 	waitmovement 0
 	hideobjectat LOCALID_PLAYER, MAP_ROUTE104
+	applymovement LOCALID_PLAYER, Route104_Movement_14F166
+	waitmovement 0
 	call Common_EventScript_PlayBrineysBoatMusic
 	applymovement 7, Route104_Movement_14F09F
 	applymovement LOCALID_PLAYER, Route104_Movement_14F09F
@@ -367,7 +369,6 @@ Route104_Movement_14F09F:: @ 814F09F
 Route104_Movement_14F162:: @ 814F162
 	walk_left
 	walk_down
-	walk_down
 	step_end
 
 Route104_Movement_14F166:: @ 814F166
@@ -381,7 +382,6 @@ Route104_Movement_14F168:: @ 814F168
 	step_end
 
 Route104_Movement_14F16C:: @ 814F16C
-	walk_down
 	walk_down
 	step_end
 
