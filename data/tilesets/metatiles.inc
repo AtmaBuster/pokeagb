@@ -662,3 +662,51 @@ gMetatiles_MauvilleME2::
 	.align 1
 gMetatileAttributes_MauvilleME2::
 	.incbin "data/tilesets/secondary/mauville_me2/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_LavaridgeME2::
+	.incbin "data/tilesets/secondary/lavaridge_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_LavaridgeME2::
+	.incbin "data/tilesets/secondary/lavaridge_me2/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_PacifidlogME2::
+	.incbin "data/tilesets/secondary/pacifidlog_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_PacifidlogME2::
+	.incbin "data/tilesets/secondary/pacifidlog_me2/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_MossdeepME2::
+	.incbin "data/tilesets/secondary/mossdeep_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_MossdeepME2::
+	.incbin "data/tilesets/secondary/mossdeep_me2/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_LilycoveME2::
+	.incbin "data/tilesets/secondary/lilycove_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_LilycoveME2::
+	.incbin "data/tilesets/secondary/lilycove_me2/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_SootopolisME2::
+	.incbin "data/tilesets/secondary/sootopolis_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_SootopolisME2::
+	.incbin "data/tilesets/secondary/sootopolis_me2/metatile_attributes.bin"
+
+	.align 1
+gMetatiles_PetalburgME2::
+	.incbin "data/tilesets/secondary/petalburg_me2/metatiles.bin"
+
+	.align 1
+gMetatileAttributes_PetalburgME2::
+	.incbin "data/tilesets/secondary/petalburg_me2/metatile_attributes.bin"

@@ -27,7 +27,50 @@
     }
   ],
   "object_events": [],
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 11,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE112_ME2",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 22,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE112_ME2",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 28,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE112_ME2",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 29,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE112_ME2",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 6,
+      "y": 46,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE112_ME2",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 7,
+      "y": 46,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE112_ME2",
+      "dest_warp_id": "3"
+    }
+  ],
   "coord_events": [],
   "bg_events": []
 }

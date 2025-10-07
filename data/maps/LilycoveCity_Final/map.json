@@ -29,6 +29,13 @@
       "elevation": 0,
       "dest_map": "MAP_SLATEPORT_CITY_FINAL",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 24,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_LILYCOVE_CITY_XLS",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],

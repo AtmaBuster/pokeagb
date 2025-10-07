@@ -2030,3 +2030,117 @@ gTilesetPalettes_MauvilleME2::
 	.align 2
 gTilesetTiles_MauvilleME2::
 	.incbin "data/tilesets/secondary/mauville_me2/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_LavaridgeME2::
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/lavaridge_me2/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_LavaridgeME2::
+	.incbin "data/tilesets/secondary/lavaridge_me2/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_PacifidlogME2::
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/pacifidlog_me2/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_PacifidlogME2::
+	.incbin "data/tilesets/secondary/pacifidlog_me2/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_MossdeepME2::
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/mossdeep_me2/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_MossdeepME2::
+	.incbin "data/tilesets/secondary/mossdeep_me2/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_LilycoveME2::
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/lilycove_me2/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_LilycoveME2::
+	.incbin "data/tilesets/secondary/lilycove_me2/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_SootopolisME2::
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/sootopolis_me2/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_SootopolisME2::
+	.incbin "data/tilesets/secondary/sootopolis_me2/tiles.4bpp.lz"
+
+	.align 2
+gTilesetPalettes_PetalburgME2::
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/00.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/01.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/02.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/03.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/04.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/05.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/06.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/07.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/08.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/09.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/10.gbapal"
+	.incbin "data/tilesets/secondary/petalburg_me2/palettes/11.gbapal"
+
+	.align 2
+gTilesetTiles_PetalburgME2::
+	.incbin "data/tilesets/secondary/petalburg_me2/tiles.4bpp.lz"

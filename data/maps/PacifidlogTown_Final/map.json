@@ -29,10 +29,17 @@
   "object_events": [],
   "warp_events": [
     {
+      "x": 2,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_SLATEPORT_CITY_FINAL",
+      "dest_warp_id": "1"
+    },
+    {
       "x": 8,
       "y": 15,
       "elevation": 0,
-      "dest_map": "MAP_SLATEPORT_CITY_FINAL",
+      "dest_map": "MAP_PACIFIDLOG_TOWN_XLS",
       "dest_warp_id": "1"
     }
   ],

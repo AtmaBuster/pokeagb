@@ -17,16 +17,22 @@
     }
   ],
   "object_events": [],
-  "warp_events": [],
-  "coord_events": [],
-  "bg_events": [
+  "warp_events": [
     {
-      "type": "sign",
-      "x": 32,
-      "y": 34,
+      "x": 31,
+      "y": 32,
       "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "SootopolisCity_XLS_EventScript_Warp"
+      "dest_map": "MAP_MOSSDEEP_CITY_XLS",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 43,
+      "y": 31,
+      "elevation": 0,
+      "dest_map": "MAP_SOOTOPOLIS_CITY_ME2",
+      "dest_warp_id": "1"
     }
-  ]
+  ],
+  "coord_events": [],
+  "bg_events": []
 }

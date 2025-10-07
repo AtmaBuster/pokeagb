@@ -868,7 +868,7 @@ gTileset_SlateportFinal::
 	.4byte gTilesetPalettes_SlateportFinal
 	.4byte gMetatiles_SlateportFinal
 	.4byte gMetatileAttributes_SlateportFinal
-	.4byte TilesetCB_Slateport @ animation callback
+	.4byte NULL @ animation callback
 
 	.align 2
 gTileset_GeneralFinal::
@@ -1022,4 +1022,70 @@ gTileset_MauvilleME2::
 	.4byte gTilesetPalettes_MauvilleME2
 	.4byte gMetatiles_MauvilleME2
 	.4byte gMetatileAttributes_MauvilleME2
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_LavaridgeME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_LavaridgeME2
+	.4byte gTilesetPalettes_LavaridgeME2
+	.4byte gMetatiles_LavaridgeME2
+	.4byte gMetatileAttributes_LavaridgeME2
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_PacifidlogME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_PacifidlogME2
+	.4byte gTilesetPalettes_PacifidlogME2
+	.4byte gMetatiles_PacifidlogME2
+	.4byte gMetatileAttributes_PacifidlogME2
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_MossdeepME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_MossdeepME2
+	.4byte gTilesetPalettes_MossdeepME2
+	.4byte gMetatiles_MossdeepME2
+	.4byte gMetatileAttributes_MossdeepME2
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_LilycoveME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_LilycoveME2
+	.4byte gTilesetPalettes_LilycoveME2
+	.4byte gMetatiles_LilycoveME2
+	.4byte gMetatileAttributes_LilycoveME2
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_SootopolisME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_SootopolisME2
+	.4byte gTilesetPalettes_SootopolisME2
+	.4byte gMetatiles_SootopolisME2
+	.4byte gMetatileAttributes_SootopolisME2
+	.4byte NULL @ animation callback
+
+	.align 2
+gTileset_PetalburgME2::
+	.byte TRUE @ is compressed
+	.byte TRUE @ is secondary
+	.2byte 0 @ padding
+	.4byte gTilesetTiles_PetalburgME2
+	.4byte gTilesetPalettes_PetalburgME2
+	.4byte gMetatiles_PetalburgME2
+	.4byte gMetatileAttributes_PetalburgME2
 	.4byte NULL @ animation callback

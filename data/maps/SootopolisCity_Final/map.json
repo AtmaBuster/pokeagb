@@ -19,11 +19,18 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 43,
-      "y": 31,
+      "x": 31,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_MOSSDEEP_CITY_FINAL",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 43,
+      "y": 31,
+      "elevation": 0,
+      "dest_map": "MAP_SOOTOPOLIS_CITY_XLS",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],
